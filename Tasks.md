@@ -1,5 +1,14 @@
 Tasks for each member of the team
 
-Vision
-Is a [product | service] for [client | user] who has to [need | opportunity | problem].
-It is called [product name] and is a [application category] that [benefit | reason for purchase]. Unlike [main competitor | alternative] our [product | service] [competitive differential].
+1. IDEA PROYECTO EXCEL
+2. TABLERO DE VISION DE PRODUCTO -  SE REGISTRA EN LA WIKI
+3. CREAR EL REPOSITORIO (LISTO) - PONER LINK EN EL EXCEL
+4. RECOPILAR INFORMACIÓN - SE PUEDE PONER EN LA WIKI -> VALIDAR SI LA IDEA SI ES UN PROBLEMA
+5. SPRINT PLANNING -> USAR TECNICA DE LA HABURGUESA E INICIALMENTE LO REGITRAMOS EN LA WIKI
+-> CARACTERISTICAS, FUNCIONES, LO QUE NOS IMAGINAMOS QUE VA A TENER...
+6. LISTAR LOS REQUISITOS CON LA PLANTILLA -> TAMBIEN EN LA WIKI
+EN LA M DEBEN IR QUEDANDO LOS DIFERENCIADORES DEL PROYECTOS
+
+
+
+
