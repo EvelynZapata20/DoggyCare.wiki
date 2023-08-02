@@ -1,7 +1,11 @@
 Summary of weekly team meetings.
 
 **Meeting Times:**  
+
+
 Planning Meeting: Thursday 3:00pm  
+
+
 Control Meeting: Tuesday 8:00am
 
 # Week2
