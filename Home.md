@@ -1,7 +1,7 @@
 # Introduction:
 
 ## Purpose
-##Scope
+## Scope
 Dogs hold a special place in the hearts of their owners, playing a vital role as companions and coming to be regarded as members of the family. However, like all living beings, their health can be affected by diseases that are sometimes detected late.  
 
 The absence of health monitoring and predictions in canines poses significant challenges for both dog owners and veterinarians.
