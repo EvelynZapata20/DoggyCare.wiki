@@ -1,13 +1,6 @@
-Tasks for each member of the team
+# Product Vision Board
 
-# Second Week
-
-1. Put the project idea in Excel ✅
-2. Make the product vision board ✅
-3. Create the repository and put the link in Excel ✅
-4. Collect information and validate if the idea is a problem 
-5. Make the sprint planning
-6. List the requirements with the template ✅
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/140737134/9fd80549-4229-4eb2-9fd2-05a36a172efc)
 
 
 
