@@ -29,7 +29,7 @@ _Control Meeting:_ Monday 2:00 pm
 ## Julián Agudelo Cifuentes
 
 ## Emanuel Patiño Vera
--Last week I made 8 functional requirements, the  "Needs" and "Business Goals" sections in the visioning board and and I started to collect more information about the problem and how I could implement the solution (what technologies could I use).I also did the prioritization of the requirements with its resective description of acceptance criteria.
--This week I am going to work on deliverable 1. Refining the requirements that we already have defined and improving the design of our web platform. I will also make the elevator pitch and start the development of a small functional part that distinguishes our page.
+- Last week I made 8 functional requirements, the  "Needs" and "Business Goals" sections in the visioning board and and I started to collect more information about the problem and how I could implement the solution (what technologies could I use).I also did the prioritization of the requirements with its resective description of acceptance criteria.
+- This week I am going to work on deliverable 1. Refining the requirements that we already have defined and improving the design of our web platform. I will also make the elevator pitch and start the development of a small functional part that distinguishes our page.
 
 
