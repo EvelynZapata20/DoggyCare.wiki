@@ -14,7 +14,7 @@ _Control Meeting:_ Monday 2:00 pm
 ## Julián Agudelo Cifuentes
 - Last week whe thought about what project what we wanna do, and finally we decide toke Doggycare.
 - This week I work in the visioning board, specially I did the section "product", and I did 7 functional requirements and make the priorization of them with the technique MOSCOW.
-- The obstacle of this weekend was that I didn't know how to do a requirement with all the parts that need, but after read and investigate a little I can solve that questions I had.
+- The obstacle of this weekend was first select the project and investigate a little about scrum because I never hear about it before.
 
 ## Emanuel Patiño Vera
 - Last week I join a team and propose one project idea.
@@ -31,6 +31,8 @@ _Control Meeting:_ Monday 2:00 pm
 
 ## Julián Agudelo Cifuentes
 - Last week I did my part of the visioning board and the 7 functional requiremnets.
+- This wee I will revise all the requirements for that achieves all the parameters, after that I will do the backlog of the requirements.
+- The obstacle of this weekend was that I didn't know how to do a requirement with all the parts that need, but after read and investigate a little I can solve that questions I had.
 
 ## Emanuel Patiño Vera
 - Last week I made 8 functional requirements, the  "Needs" and "Business Goals" sections in the visioning board and and I started to collect more information about the problem and how I could implement the solution (what technologies could I use).I also did the prioritization of the requirements with its resective description of acceptance criteria.
