@@ -1,6 +1,6 @@
 # Homepage
 
-<img width="500" alt="Home Page" src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/4aaa1f6d-470d-4919-a9bb-fb825ab8f0db">
+<img width="800" alt="Home Page" src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/4aaa1f6d-470d-4919-a9bb-fb825ab8f0db">
 
 # User Pages
 
