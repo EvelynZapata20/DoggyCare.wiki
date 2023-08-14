@@ -8,7 +8,7 @@
 | FR01 | As soon as the user logs in, the system shall provide the user with the ability to choose the tab related to their pet's information that they want to see, the available tabs for the user to choose from are pet profile, health predictions or specific appointments.   |
 | FR02 | After selecting a dog, the system shall be able to make predictions about its health by analyzing the pet's medical history, including past illnesses and treatments, as well as the data of other dogs with similarities.  |
 | FR03 | During the pet registration process, the system shall enable the veterinary clinic staff to verify the owner's registration status within the system through a list of the registered owners.  |
-| FR04 | The system shall provide the clinics with the ability to register the client's pets, providing details such as name, photo, breed, age, gender, medical history, vaccines and extra info.  |
+| FR04 | The system shall provide the vets with the ability to register the client's pets, providing details such as name, photo, breed, age, gender, medical history, vaccines and extra info.  |
 | FR05 | The system shall provide the clients with the ability to perform searches based on their dog’s breed, age, and medical history to obtain a list of possible associated diseases or common health issues.  |
 | FR06 | The website shall be able to show all information about the veterinary to the user like the address phone number, and all the basic information.  |
 
