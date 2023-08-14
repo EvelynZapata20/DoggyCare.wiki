@@ -38,6 +38,7 @@
 ## Won't Have
 The system won’t have payment processing for veterinary services and treatments. 
 
+# Domain Model
 
-
+# High-Level Design
 
