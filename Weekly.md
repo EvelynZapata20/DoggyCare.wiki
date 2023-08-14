@@ -39,7 +39,7 @@ _Control Meeting:_ Monday 2:00 pm
 - This week I am going to work on deliverable 1. Refining the requirements that we already have defined and improving the design of our web platform. I will also make the elevator pitch and start the development of a small functional part that distinguishes our page.
 
 
-# Third Week: Thursday August 03rd
+# Third Week: Thursday August 10th
 
 ## Evelyn Alejandra Zapata Tobón
 - Last week I started the design prototype of the web page, checked the system requirements structure, and set up the project framework in Django.
