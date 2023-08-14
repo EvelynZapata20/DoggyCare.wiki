@@ -1,7 +1,7 @@
 # Product Vision Board
 ![image](https://github.com/EvelynZapata20/DoggyCare/assets/140737134/9fd80549-4229-4eb2-9fd2-05a36a172efc)
 
-# Requirements Prioritisation - MoSCow
+# Requirements Prioritisation - MoSCoW
 ## Must Have
 |  ID  | Requirement |
 | ---- | ------------- |
@@ -34,6 +34,9 @@
 | FR19 | The service could provide a space for the veterinary where they can post important information for the users. |
 | FR20 | The service could provide the user with the ability to take a virtual appointment for his pet in the veterinary, the user can take one virtual appointment only if the veterinary provides this type of service.  |
 | FR21 | The service could be able to show the different types of appointments the user can select for his pet. |
+
+## Won't Have
+The system won’t have payment processing for veterinary services and treatments. 
 
 
 
