@@ -24,18 +24,19 @@ Our goal is to provide a solution that not only improves the health of dogs, but
 ### 1.3.3. User Characteristics
 ### 1.3.4. Limitations
 ## 1.4. Definitions
-## ABBREVIATIONS
-FR (Functional Requirement): function performed by the system
-MVP (Minimum Viable Product): product with the basic characteristics to satisfy the needs of users.
-XSS (Cross-Site Scripting): It is a common security vulnerability in web applications.
-CSS (Cascading Style Sheets): It is a design language used in web development to control the presentation and visual appearance of HTML pages.
-SQL (Structured Query Language): It is a programming language used to manage and manipulate relational databases.
-HTTPS (HyperText Transfer Protocol Secure): It is a communication protocol used on the Internet to ensure the security and privacy of information transmitted between a web browser and a server.
-PX: Pixels
-MB (Megabyte): A megabyte is a unit of measurement of information or storage.
-JPEG (Joint Photographic Experts Group): JPEG is a lossy compression format, which means that it reduces file size by removing certain information from the image.
-PNG (Portable Network Graphics): PNG is a lossless compression format, which means that it preserves all of the original image information without loss of quality.
-DOMAIN
+### ## ABBREVIATIONS
+•	**FR (Functional Requirement)**: function performed by the system
+•	**MVP (Minimum Viable Product)**: product with the basic characteristics to satisfy the needs of users.
+•	**XSS (Cross-Site Scripting)**: It is a common security vulnerability in web applications.
+•	**CSS (Cascading Style Sheets)**: It is a design language used in web development to control the presentation and visual appearance of HTML pages.
+•	**SQL (Structured Query Language)**: It is a programming language used to manage and manipulate relational databases.
+•	**HTTPS (HyperText Transfer Protocol Secure)**: It is a communication protocol used on the Internet to ensure the security and privacy of information transmitted between a web browser and a server.
+•	**PX**: Pixels
+•	**MB (Megabyte)**: A megabyte is a unit of measurement of information or storage.
+•	**JPEG (Joint Photographic Experts Group)**: JPEG is a lossy compression format, which means that it reduces file size by removing certain information from the image.
+•	**PNG (Portable Network Graphics)**: PNG is a lossless compression format, which means that it preserves all of the original image information without loss of quality.
+
+### DOMAIN
 User: person who uses doggy care from their browser, it can be a veterinarian or a client.
 Client: user that has a dog and recurs to the vets.
 Dog: client pet.
