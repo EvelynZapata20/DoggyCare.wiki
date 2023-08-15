@@ -24,6 +24,28 @@ Our goal is to provide a solution that not only improves the health of dogs, but
 ### 1.3.3. User Characteristics
 ### 1.3.4. Limitations
 ## 1.4. Definitions
+## ABBREVIATIONS
+FR (Functional Requirement): function performed by the system
+MVP (Minimum Viable Product): product with the basic characteristics to satisfy the needs of users.
+XSS (Cross-Site Scripting): It is a common security vulnerability in web applications.
+CSS (Cascading Style Sheets): It is a design language used in web development to control the presentation and visual appearance of HTML pages.
+SQL (Structured Query Language): It is a programming language used to manage and manipulate relational databases.
+HTTPS (HyperText Transfer Protocol Secure): It is a communication protocol used on the Internet to ensure the security and privacy of information transmitted between a web browser and a server.
+PX: Pixels
+MB (Megabyte): A megabyte is a unit of measurement of information or storage.
+JPEG (Joint Photographic Experts Group): JPEG is a lossy compression format, which means that it reduces file size by removing certain information from the image.
+PNG (Portable Network Graphics): PNG is a lossless compression format, which means that it preserves all of the original image information without loss of quality.
+DOMAIN
+User: person who uses doggy care from their browser, it can be a veterinarian or a client.
+Client: user that has a dog and recurs to the vets.
+Dog: client pet.
+Clinic: place where users go to appointments with their dogs.
+Diseases: health problems that dogs can have.
+Treatments: help cure dog diseases.
+Vet: user in charge of treatment and appointments of dogs.
+Entity: an entity refers to a real-world object or concept that we need to store information about
+Django, Python and HTML: Terms and programs used in web development.
+
 
 # 2. References
 Leading medical professionals, including physicians, dentists, and veterinarians, concur unequivocally on the paramount significance of routine checkups as the bedrock of optimal pet well-being. This shared perspective underscores the critical value of early disease detection and prompt intervention, illustrating how these proactive measures can delineate the demarcation between comfort and discomfort, and even life and mortality, for our cherished pets.
