@@ -70,6 +70,8 @@ The system won’t have payment processing for veterinary services and treatment
 * A vet can schedule appointments
 * A pet can have one or more Treatments
 
+## Diagram
+
 ![image](https://github.com/EvelynZapata20/DoggyCare/assets/140737134/89d7fbbc-63ed-4605-b7ec-65f720f4f9a3)
 
 
