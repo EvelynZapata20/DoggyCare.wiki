@@ -40,8 +40,7 @@ The system won’t have payment processing for veterinary services and treatment
 
 # Domain Model
 
-* Problem domain: DoggyCare
-* Business rules:
+## Business rules:
 * User: Name, age, identification, telephone number, cell phone number, address, e-mail, password
 * Client: Number of dogs, history.
 * Dog: client identification, name, ID, breed, age, gender, weight, medical history, vaccines, extra info.
@@ -52,6 +51,7 @@ The system won’t have payment processing for veterinary services and treatment
 * Treatment: Name, Description, Duration, Price, Availability.
 * Clinic: Name, Address, ID, Specialty, Opening hours, valoration.
 
+## Relations
 
 * A user can have multiple dogs
 * A user can have multiple cellphone numbers
@@ -60,7 +60,6 @@ The system won’t have payment processing for veterinary services and treatment
 * A dog cannot NOT have client identification, name, ID, breed, age, gender, medical history, vaccines, weight.
 * A dog has a unique client.
 * A dog has a unique medical history.
-
 * We need to know the age of a player
 * A vet may not have a specialty.
 * The identification is unique for every user.
