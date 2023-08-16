@@ -40,36 +40,36 @@ The system won’t have payment processing for veterinary services and treatment
 
 # Domain Model
 
-* • Problem domain: DoggyCare
-* • Business rules:
-* • User: Name, age, identification, telephone number, cell phone number, address, e-mail, password
-* • Client: Number of dogs, history.
-* • Dog: client identification, name, ID, breed, age, gender, weight, medical history, vaccines, extra info.
-* • Medical History: Dog ID, diseases, treatments, appointments, medical tests.
-* • Vet: Specialty, experience, clinics.
-* • Appointments: Time, date, client name, dog name, vet name, place, type.
-* • Diseases: Name, Risk, Symptom, frequency, Description, Treatment.
-* • Treatment: Name, Description, Duration, Price, Availability.
-* • Clinic: Name, Address, ID, Specialty, Opening hours, valoration.
+* Problem domain: DoggyCare
+* Business rules:
+* User: Name, age, identification, telephone number, cell phone number, address, e-mail, password
+* Client: Number of dogs, history.
+* Dog: client identification, name, ID, breed, age, gender, weight, medical history, vaccines, extra info.
+* Medical History: Dog ID, diseases, treatments, appointments, medical tests.
+* Vet: Specialty, experience, clinics.
+* Appointments: Time, date, client name, dog name, vet name, place, type.
+* Diseases: Name, Risk, Symptom, frequency, Description, Treatment.
+* Treatment: Name, Description, Duration, Price, Availability.
+* Clinic: Name, Address, ID, Specialty, Opening hours, valoration.
 
 
-* • A user can have multiple dogs
-* • A user can have multiple cellphone numbers
-* • A user may not have a telephone number
-* • A user cannot NOT have identification, name, age, address, e-mail and password
-* • A dog cannot NOT have client identification, name, ID, breed, age, gender, medical history, vaccines, weight.
-* • A dog has a unique client.
-* • A dog has a unique medical history.
+* A user can have multiple dogs
+* A user can have multiple cellphone numbers
+* A user may not have a telephone number
+* A user cannot NOT have identification, name, age, address, e-mail and password
+* A dog cannot NOT have client identification, name, ID, breed, age, gender, medical history, vaccines, weight.
+* A dog has a unique client.
+* A dog has a unique medical history.
 
-* • We need to know the age of a player
-* • A vet may not have a specialty.
-* • The identification is unique for every user.
-* • The ID is unique for every dog.
-* • The time and date are unique for every appointment.
-* • A user can be a vet or/and a client.
-* • A client can schedule appointments.
-* • A vet can schedule appointments
-* • A pet can have one or more Treatments
+* We need to know the age of a player
+* A vet may not have a specialty.
+* The identification is unique for every user.
+* The ID is unique for every dog.
+* The time and date are unique for every appointment.
+* A user can be a vet or/and a client.
+* A client can schedule appointments.
+* A vet can schedule appointments
+* A pet can have one or more Treatments
 
 ![image](https://github.com/EvelynZapata20/DoggyCare/assets/140737134/89d7fbbc-63ed-4605-b7ec-65f720f4f9a3)
 
