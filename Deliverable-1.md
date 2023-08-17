@@ -327,7 +327,26 @@ The information sources for this context include:
 | FR04 | The system shall provide the vets with the ability to register the client's pets, providing details such as name, photo, breed, birthdate, gender, medical history, vaccines and extra info.   |
 | FR05 | The system shall provide the clients with the ability to perform searches based on their dog’s breed, birthdate, and medical history to obtain a list of possible associated diseases or common health issues.  |
 | FR06 | The website shall be able to show all information about the veterinary to the user like the address phone number, and all the basic information.  |
-| FR07 | if the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info). |
+| FR07 | if the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info).
+Acceptance Criteria: 
+
+After successful registration, the system will redirect the user to the login window. 
+
+If a user is already registered (you try to register and your entered name, email or identification are already registered in the database) a message will be displayed and you will be redirected to the login window. 
+
+The user type field can be filled with “client” or “vet”. 
+
+The email entered must contain the following structure [someone@something.co(com](mailto:someone@something.co(com)) 
+
+The password must contain a minimum of 8 characters and at least one special character. 
+
+The register page must have a “Confirm password” field. 
+
+The introduced info in the “password” field must match with the “confirm password” field to allow the user register 
+
+The registration window will have the mentioned fields and buttons to return to the start of the session or finish the registration. 
+
+If any of the fields does not comply with the aforementioned, the program will not allow registration, displaying a message for the user to verify the information.
 | FR08 |  If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password.  |
 | FR09 | The system should provide the clinics with the ability to schedule user appointments if and only if the appointment date is greater than the current date.  |
 | FR10 | After generating health predictions about a dog's well-being, the system should display them in descending order of likelihood, starting with the most probable predictions, and including the corresponding preventive measures for the predictions.  |
