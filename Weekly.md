@@ -17,7 +17,7 @@ _Control Meeting:_ Monday 2:00 pm
 - The obstacle of this weekend was first select the project and investigate a little about scrum because I never hear about it before.
 
 ## Emanuel Patiño Vera
-- Last week I join a team and propose one project idea.
+- Last week I joined a team and propose one project idea.
 - This week I will join the project repository, contribute to the visioning board with the the "Needs" and "Business Goals" section, list 7 functional requirements and make their respective priorization, and collect information to give context to the problem.
 - A possible obstacle is that it is my first time using the scrum methodology to carry out projects and it is a bit difficult for me to prioritize so many aspects and plan all the processes in a more detailed way. To solve this, we made calendars and established dates to keep track of our progress.
 
@@ -36,10 +36,11 @@ _Control Meeting:_ Monday 2:00 pm
 
 ## Emanuel Patiño Vera
 - Last week I made 7 functional requirements, the  "Needs" and "Business Goals" sections in the visioning board and and I started to collect more information about the problem and how I could implement the solution (what technologies could I use).I also did the prioritization of the requirements with its resective description of acceptance criteria.
-- This week I am going to work on deliverable 1. Refining the requirements that we already have defined and improving the design of our web platform. I will also make the elevator pitch and start the development of a small functional part that distinguishes our page.
+- This week I am going to work on deliverable 1 Introduction(scope and definitions section). List performance, usability, database, external interface requirements and complement and review the requirements made in previous weeks. In addition, I will complement the problem domain. I will also participate in the coding of our window to present in the first presentation. Finally i will participate in the video record of the deliverable.
+- I found obstacles doing some descriptions of the requirements and its backlog, since I had to define very well which were the really important functionalities for our program.
 
 
-# Third Week: Thursday August 10th
+# Fourth Week: Thursday August 10th
 
 ## Evelyn Alejandra Zapata Tobón
 - Last week I started the design prototype of the web page, checked the system requirements structure, and set up the project framework in Django.
@@ -49,4 +50,7 @@ _Control Meeting:_ Monday 2:00 pm
 ## Julián Agudelo Cifuentes
 
 ## Emanuel Patiño Vera
+- Last week I worked on deliverable 1 Introduction(scope and definitions section). I Listed performance, usability, database, external interface requirements and complement and review the requirements made in previous weeks. In addition, I complemented the problem domain. I also participated in the coding of our window to present in the first presentation. Finally i participated in the video record of the deliverable.
+- This week I will do the project retrospective of the sprint 1 and continue with the coding of the others interfaces.
+- I found some obstacles when doing web programming with django and python, since I am not very familiar with the concepts, but I was able to solve it by referring to the documentation.
 
