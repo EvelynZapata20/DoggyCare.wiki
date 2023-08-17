@@ -35,7 +35,7 @@ _Control Meeting:_ Monday 2:00 pm
 - The obstacle of this weekend was that I didn't know how to do a requirement with all the parts that need, but after read and investigate a little I can solve that questions I had.
 
 ## Emanuel Patiño Vera
-- Last week I made 8 functional requirements, the  "Needs" and "Business Goals" sections in the visioning board and and I started to collect more information about the problem and how I could implement the solution (what technologies could I use).I also did the prioritization of the requirements with its resective description of acceptance criteria.
+- Last week I made 7 functional requirements, the  "Needs" and "Business Goals" sections in the visioning board and and I started to collect more information about the problem and how I could implement the solution (what technologies could I use).I also did the prioritization of the requirements with its resective description of acceptance criteria.
 - This week I am going to work on deliverable 1. Refining the requirements that we already have defined and improving the design of our web platform. I will also make the elevator pitch and start the development of a small functional part that distinguishes our page.
 
 
