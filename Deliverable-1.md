@@ -339,11 +339,11 @@ The information sources for this context include:
 | PR06 | As soon as the client searches for multiple items, the system should show the results in less than 3 seconds. |
 | PR07 | The appointment scheduling system should support 30 simultaneous clients registering appointments. |
 ## 3.5. Logical Database Requirements
-**Performance and Optimization: ** 
+**Performance and Optimization:** 
 
 - After a client performs a search, the database subsystem could create indexes on frequently used fields to speed up queries and ensure efficient search operations. 
 
-**Data entities and their relationships: **
+**Data entities and their relationships:**
 
 - The database should store all the information related to the clinics in the Clinic entity. 
 
