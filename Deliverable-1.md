@@ -319,6 +319,7 @@ The information sources for this context include:
 **Completion Messages:** This interface does not require direct input from the user, so it does not show a completion message. 
 
 ## 3.2. Functions
+|  ID  | Requirement |
 | ---- | ------------- |
 | FR01 | As soon as the user logs in, the system shall provide the user with the ability to choose the tab related to their pet's information that they want to see, the available tabs for the user to choose from are pet profile, health predictions or specific appointments.   |
 | FR02 | After selecting a dog, the system shall be able to make predictions about its health by analyzing the pet's medical history, including past illnesses and treatments, as well as the data of other dogs with similarities.  |
