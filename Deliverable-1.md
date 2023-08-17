@@ -327,8 +327,7 @@ The information sources for this context include:
 | FR04 | The system shall provide the vets with the ability to register the client's pets, providing details such as name, photo, breed, birthdate, gender, medical history, vaccines and extra info.   |
 | FR05 | The system shall provide the clients with the ability to perform searches based on their dog’s breed, birthdate, and medical history to obtain a list of possible associated diseases or common health issues.  |
 | FR06 | The website shall be able to show all information about the veterinary to the user like the address phone number, and all the basic information.  |
-| FR07 | if the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info).
-|
+| FR07 | if the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info).|
 | FR08 |  If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password.  |
 | FR09 | The system should provide the clinics with the ability to schedule user appointments if and only if the appointment date is greater than the current date.  |
 | FR10 | After generating health predictions about a dog's well-being, the system should display them in descending order of likelihood, starting with the most probable predictions, and including the corresponding preventive measures for the predictions.  |
