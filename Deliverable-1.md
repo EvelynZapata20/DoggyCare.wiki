@@ -320,7 +320,84 @@ The information sources for this context include:
 
 ## 3.2. Functions
 ## 3.3. Usability Requirements 
-
-## 3.4. Definitions
+|  ID  | Requirement |
+| ---- | ------------- |
+| UR01 | **Efficient search:** As soon as the client searches for a specific disease, the system shall display the search matches directly on the screen. |
+| UR02 | **Categorization:** The system should classify diseases into categories with subcategories, which will help users find information. |
+| UR03 | **Clear and Intuitive Navigation:** The system interface shall prioritize clear visual cues, logical organization, and straightforward interactions, ensuring users of varying technical backgrounds can interact with the system effectively. |
+| UR04 | **Responsive Design:** The system should incorporate a responsive design approach to ensure that the web page adapts and displays appropriately across various devices and screen sizes, including desktop computers, tablets, and mobile phones, improving the user experience by providing a consistent and accessible layout regardless of the device used to access the website.   |
+| UR05 | **Appointment Tracking:** The system shall provide users with a calendar feature to effortlessly view and manage upcoming appointments for their pets. The calendar interface should be intuitive, enabling users to quickly access and update their appointments without confusion. |
+| UR06 | **Feedback System:** The system shall facilitate user feedback by offering a tool to rate veterinary services that users have previously utilized. The feedback mechanism should be seamlessly integrated into the user interface, ensuring ease of use and encouraging users to provide valuable input on the quality of veterinary services. |
+## 3.4. Performance Requirements
+|  ID  | Requirement |
+| ---- | ------------- |
+| PR01 | The system should generate and display predictive health reports for a dog within 10 seconds of data submission. |
+| PR02 | During the pet registration process DoggyCare should support uploading and processing pet images with a maximum response time of 8 seconds per image. |
+| PR03 | The different searching you can do in the service will respond in maximum 10 seconds after press enter. |
+| PR04 | If the user posts a comment that will be upload in maxim 5-7 second depending on the internet connection. |
+| PR05 | As soon as the user opens DoggyCare, the main screen (clients or vets main page) should load in a maximum time of 3 seconds. |
+| PR06 | As soon as the client searches for multiple items, the system should show the results in less than 3 seconds. |
+| PR07 | The appointment scheduling system should support 30 simultaneous clients registering appointments. |
 ## 3.5. Logical Database Requirements
+**Performance and Optimization: ** 
+
+- After a client performs a search, the database subsystem could create indexes on frequently used fields to speed up queries and ensure efficient search operations. 
+
+**Data entities and their relationships: **
+
+- The database should store all the information related to the clinics in the Clinic entity. 
+
+- The database should store all the information related to the appointments in the Appointment entity. 
+
+- The database should store all the information related to the vets in the Vet entity. 
+
+- The database should store all the information related to the treatments in the Treatment entity. 
+
+- The database should store all the information related to the users in the User entity. 
+
+- The database should store all the information related to the clients in the Client entity. 
+
+- The database should store all the information related to dogs in the Dog entity. 
+
+- The database should store all the information related to the diseases in the Disease entity. 
+
+- The User entity should be a client or a vet. 
+
+- The Client entity could have one or many dogs. 
+
+- The Clinic entity could be related(has) with zero or many vets. 
+
+- The Dog entity could be related(has) with zero or many diseases. 
+
+- The Dog entity could be related(has) with zero or many treatments. 
+
+- The Client entity could be related(schedules) with zero or many appointments. 
+
+- The Client entity could be related(rates) with zero or many clinics. 
+
+- The Client entity could be related(rates) with zero or many vets. 
+
+- The Vet entity could be related(schedules) with zero or many Appointments. 
+
+- The Vet entity could be related(provides) with one or many Treatments. 
+
+- The database should have dates, integers, floats, image, text data types. 
+
+- The database information should be used in the searches. 
+
+- The system should provide the vets with the ability to access the user’s database information. 
+
+**Data verification:**
+
+- All the pets will have a medical history and have one pet owner registered for them. 
+
+**User Accessibility:** 
+
+- The user can access the medical history of his pets, but the user can only see the information 
+
+**Data Validation:** 
+
+- The system should validate user inputs, such as health records, to prevent erroneous or incomplete data from being saved, reducing the risk of data integrity issues, and ensuring the accuracy and consistency of the information stored in the database. 
+
 ## 3.6. Design Constraints
+# 4. Video
