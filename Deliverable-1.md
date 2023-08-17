@@ -166,7 +166,7 @@ DoggyCare is designed as a standalone web-based service intended to enhance the 
 
 ## 1.4. Definitions
 
-### ABBREVIATIONS 
+### Abbreviations 
 
 **FR (Functional Requirement):** Function performed by the system 
 
@@ -198,7 +198,7 @@ DoggyCare is designed as a standalone web-based service intended to enhance the 
 
 **PNG (Portable Network Graphics):** PNG is a lossless compression format, which means that it preserves all the original image information without loss of quality. 
 
-### DOMAIN 
+### Domain 
 
 **User:** a person who uses doggy care from their browser, it can be a veterinarian or a client. 
 
@@ -319,6 +319,28 @@ The information sources for this context include:
 **Completion Messages:** This interface does not require direct input from the user, so it does not show a completion message. 
 
 ## 3.2. Functions
+| ---- | ------------- |
+| FR01 | As soon as the user logs in, the system shall provide the user with the ability to choose the tab related to their pet's information that they want to see, the available tabs for the user to choose from are pet profile, health predictions or specific appointments.   |
+| FR02 | After selecting a dog, the system shall be able to make predictions about its health by analyzing the pet's medical history, including past illnesses and treatments, as well as the data of other dogs with similarities.  |
+| FR03 | During the pet registration process, the system shall enable the veterinary clinic staff to verify the owner's registration status within the system through a list of the registered owners.  |
+| FR04 | The system shall provide the vets with the ability to register the client's pets, providing details such as name, photo, breed, birthdate, gender, medical history, vaccines and extra info.   |
+| FR05 | The system shall provide the clients with the ability to perform searches based on their dog’s breed, birthdate, and medical history to obtain a list of possible associated diseases or common health issues.  |
+| FR06 | The website shall be able to show all information about the veterinary to the user like the address phone number, and all the basic information.  |
+| FR07 | if the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info). |
+| FR08 |  If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password.  |
+| FR09 | The system should provide the clinics with the ability to schedule user appointments if and only if the appointment date is greater than the current date.  |
+| FR10 | After generating health predictions about a dog's well-being, the system should display them in descending order of likelihood, starting with the most probable predictions, and including the corresponding preventive measures for the predictions.  |
+| FR11 | After reading the dog’s information, the system should provide detailed information about the services offered by the veterinary clinics (the available treatments).  |
+| FR12 | The system should provide the veterinary clinics with the ability to access an administration panel where they can manage their client and pet information. |
+| FR13 | The system should provide the users with the ability to access an administration panel where they can manage their personal info. |
+| FR14 | The website should provide the user with the ability to communicate with the veterinary, the veterinary would select the opening hours they respond to this chat.  |
+| FR15 | If the user can’t attend an appointment in the veterinary, the website should provide the user with the ability to cancel a date that was programmed by the veterinary or the user. |
+| FR16 | After accessing a veterinary clinic or service, the system could provide the user with an interactive form that allows them to submit reviews, feedback, and ratings for the veterinary clinics and services they have used, as well as rate the professionals who provided the service.   |
+| FR17 | The system could include a data export feature for clinics that allows them to generate and download comprehensive reports on their patients' health trends, including relevant and detailed information like medical history, medication records, immunizations, and treatment progress.   |
+| FR18 |  If the client's pet has the possibility of suffering from a disease, the system could send a notification to the principal DoggyCare page reminding the client about preventive care for his pet.  |
+| FR19 | The service could provide a space for the veterinary where they can post important information for the users. |
+| FR20 | The service could provide the user with the ability to take a virtual appointment for his pet in the veterinary, the user can take one virtual appointment only if the veterinary provides this type of service.  |
+| FR21 | The service could be able to show the different types of appointments the user can select for his pet. |
 ## 3.3. Usability Requirements 
 |  ID  | Requirement |
 | ---- | ------------- |
@@ -400,4 +422,14 @@ The information sources for this context include:
 - The system should validate user inputs, such as health records, to prevent erroneous or incomplete data from being saved, reducing the risk of data integrity issues, and ensuring the accuracy and consistency of the information stored in the database. 
 
 ## 3.6. Design Constraints
+**Platform Compatibility:** The software's technical architecture, developed using the Django framework and Python, must ensure compatibility across diverse platforms, encompassing various web browsers and mobile devices. This compatibility enhances accessibility and user reach.
+
+**Responsive Design:** By harnessing Django's templating system and CSS frameworks like Bootstrap, the user interface must exhibit responsive design principles. This ensures the interface adapts seamlessly to varying screen sizes and orientations, optimizing the user experience.
+
+**Cross-Browser Compatibility:** DoggyCare should be designed to be compatible with multiple web browsers, such as Google Chrome, Mozilla Firefox, Safari, and Microsoft Edge. 
+
+**Machine Learning Integration:** The system must incorporate an artificial neurolan network on TensorFlow, training the algorith to accomplish the service requirements.
+
+**Regulatory Compliance:** The software's development must adhere to industry-specific standards and regulations governing veterinary practices and data protection. This ensures the technical architecture aligns with legal and ethical considerations, fostering user trust and data security.
+
 # 4. Video
