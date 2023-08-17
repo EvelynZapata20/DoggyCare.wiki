@@ -72,7 +72,7 @@ The system won’t have payment processing for veterinary services and treatment
 
 ## Diagram
 
-![[images/PROBLEM DOMAIN.drawio]]
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/140737134/89d7fbbc-63ed-4605-b7ec-65f720f4f9a3)
 
 
 # High-Level Design
