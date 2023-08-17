@@ -75,7 +75,7 @@ Site Adaptation Requirements: The service can adapt to different veterinary clin
 
  
 
-Conditions and Constraints: 
+## Conditions and Constraints: 
 
 1. Data Accuracy: The accuracy of predictive disease analysis relies on the correctness and completeness of the input data, including medical records and historical information. 
 
