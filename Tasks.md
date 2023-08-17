@@ -41,15 +41,15 @@ The system won’t have payment processing for veterinary services and treatment
 # Domain Model
 
 ## Business rules:
-* User: Name, age, identification, telephone number, cell phone number, address, e-mail, password
-* Client: Number of dogs, history.
-* Dog: client identification, name, ID, breed, age, gender, weight, medical history, vaccines, extra info.
-* Medical History: Dog ID, diseases, treatments, appointments, medical tests.
-* Vet: Specialty, experience, clinics.
-* Appointments: Time, date, client name, dog name, vet name, place, type.
-* Diseases: Name, Risk, Symptom, frequency, Description, Treatment.
-* Treatment: Name, Description, Duration, Price, Availability.
-* Clinic: Name, Address, ID, Specialty, Opening hours, valoration.
+* **User:** Name, age, identification, telephone number, cell phone number, address, e-mail, password
+* **Client:** Number of dogs, history.
+* **Dog:** client identification, name, ID, breed, age, gender, weight, medical history, vaccines, extra info.
+* **Medical History:** Dog ID, diseases, treatments, appointments, medical tests.
+* **Vet:** Specialty, experience, clinics.
+* **Appointments:** Time, date, client name, dog name, vet name, place, type.
+* **Diseases:** Name, Risk, Symptom, frequency, Description, Treatment.
+* **Treatment:** Name, Description, Duration, Price, Availability.
+* **Clinic:** Name, Address, ID, Specialty, Opening hours, valoration.
 
 ## Relations
 
