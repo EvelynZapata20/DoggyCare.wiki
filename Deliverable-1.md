@@ -23,7 +23,7 @@ In the fast-paced world of veterinary medicine, efficient management of medical 
 
 DoggyCare addresses the need for a streamlined, comprehensive, and predictive approach to veterinary care. By offering a digital platform for veterinary clinics and pet owners, the service enhances communication, reduces administrative burdens, and leverages data-driven insights to improve the health and well-being of dogs. 
 
-Benefits: 
+## Benefits: 
 
 1. Efficiency and Accuracy: Streamlines administrative tasks, reducing paperwork and manual record-keeping errors. 
 
@@ -33,7 +33,7 @@ Benefits:
 
 4. Convenience: Pet owners can access their pet's information and schedule appointments from the comfort of their homes. 
 
-Target Audience: 
+## Target Audience: 
 
 DoggyCare is intended for veterinary clinics and pet owners seeking a modernized approach to pet care management. Veterinarians benefit from streamlined record-keeping and predictive insights, while pet owners gain access to their pet's information and a simplified appointment process. 
 
