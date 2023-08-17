@@ -44,8 +44,8 @@ _Control Meeting:_ Monday 2:00 pm
 
 ## Evelyn Alejandra Zapata Tobón
 - Last week I started the design prototype of the web page, checked the system requirements structure, and set up the project framework in Django.
-- This week I will finish the design prototype, carry out the purpose of the introduction and the collection of information in a quantitative way.
-- An obstacle can be finding concise information that uses metrics appropriately. 
+- This week I will finish the design of the prototype, I will carry out the purpose of the introduction, the collection of information in a quantitative way for the references and the design constraints, I will make the code for the veterinarian dashboard that will show the image and information of the dogs registered in the database, and finally I'll modify django's default user fields through their models.
+- An obstacle can be finding concise information that uses metrics appropriately and the proper use of django's default files to achieve the proposed functionalities.
 
 ## Julián Agudelo Cifuentes
 
