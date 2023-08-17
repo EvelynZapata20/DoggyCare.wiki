@@ -40,11 +40,185 @@ DoggyCare is intended for veterinary clinics and pet owners seeking a modernized
 DoggyCare is poised to revolutionize the veterinary industry by offering a comprehensive solution for medical records management, appointment scheduling, and predictive disease analysis. Through this service, veterinarians and pet owners can collaborate effectively to ensure the health and happiness of our furry companions. 
 
 ### 1.3.1. Product Perspective
+
+DoggyCare is designed as a standalone web-based service intended to enhance the veterinary care process for dogs. While it operates as an independent platform, it can also be integrated into a larger veterinary clinic management system. DoggyCare interfaces with external systems for data retrieval, user interaction, and predictive analysis. The primary relationship exists between DoggyCare and the larger veterinary clinic management system, if applicable. 
+
+System Interfaces: DoggyCare communicates with external systems for data synchronization and analysis. It interacts with the veterinary clinic's existing database to retrieve and update pet information, as well as with predictive analysis tools for disease predictions. 
+
+User Interfaces: DoggyCare provides an intuitive web-based user interface for both veterinarians and pet owners. Veterinarians can access and update medical records, while pet owners can schedule appointments and access their pet's information. 
+
+Hardware Interfaces: The service operates on standard web browsers and requires a stable internet connection. It can be accessed from desktops, laptops,. 
+
+Software Interfaces: DoggyCare may integrate with existing clinic management software for seamless data exchange. It also interfaces with predictive analysis software to process and analyze medical history data for disease predictions. 
+
+Communications Interfaces: DoggyCare utilizes secure communication protocols to transmit data between users and the system's server. 
+
+Memory: The system's memory requirements are modest, as it primarily deals with text-based medical records and predictive data. The amount of memory required is proportional to the number of stored pet records. 
+
+Operations: DoggyCare operates as a continuous web service, allowing users to access it at any time. Veterinarians and pet owners can input, modify, and retrieve information as needed. 
+
+Site Adaptation Requirements: The service can adapt to different veterinary clinic setups and workflows. Customization options are available for clinics to tailor the interface and features to their specific requirements.
+
 ### 1.3.2. Product Functions
+
+## Capabilities 
+
+1. Medical Records Management: DoggyCare allows veterinarians to create, update, and maintain comprehensive medical records for each registered dog. This includes recording vaccination history, diagnoses, treatments, and allergies. 
+
+2. Appointment Scheduling: Veterinarians and pet owners can schedule appointments through the system. Veterinarians can view their schedules and manage appointments, while pet owners can request and confirm appointments for their dogs. 
+
+3. Pet Owner Access: Pet owners have secure access to their pet's medical history and upcoming appointments. They can view vaccination records, treatment plans, and recommendations provided by veterinarians. 
+
+4. Predictive Disease Analysis: The system employs neural networks algorithms to analyze a dog's medical history and predict potential health risks. Veterinarians receive insights into potential diseases, enabling them to take preventive measures. 
+
+5. Data Visualization: The system offers visual representations of medical history trends and predictive analysis results, aiding veterinarians in making informed decisions. 
+
+ 
+
+Conditions and Constraints: 
+
+1. Data Accuracy: The accuracy of predictive disease analysis relies on the correctness and completeness of the input data, including medical records and historical information. 
+
+2. Internet Connectivity: A stable internet connection is essential for using DoggyCare since it's a web-based service that requires real-time data access and updates. 
+
+3. Data Security: The system must ensure the privacy and security of sensitive pet and client information, adhering to data protection regulations. 
+
+4. Training Data for Predictions: The accuracy of predictive disease analysis depends on the availability of a diverse and representative dataset for training the neuronal networks algorithms. 
+
+5. User Training: Veterinarians and pet owners need training on using the system effectively, especially for recording accurate medical information and understanding predictive analysis results. 
+
+6. Hardware Compatibility: Users must have devices compatible with modern web browsers to access the system interface. 
+
+7. Customization: The system should offer customization options to adapt to the specific workflows and requirements of different veterinary clinics.
+
 ### 1.3.3. User Characteristics
+
+1. Veterinarians 
+
+Educational Level: Typically have advanced degrees in veterinary medicine, indicating a strong educational background. 
+
+Experience: Experienced in diagnosing and treating animals, they bring a wealth of practical knowledge to the system. 
+
+Technical Expertise: Generally, have a moderate to high level of technical proficiency due to their familiarity with medical software and digital tools. 
+
+Usability Influence: Require a system that complements their diagnostic skills, aids in decision-making, and efficiently manages medical records. 
+
+2. Veterinary Staff: 
+
+Educational Level: Varied educational backgrounds, including veterinary technicians and administrative staff. 
+
+Experience: Ranges from entry-level to experienced staff members. 
+
+Technical Expertise: May have varying levels of technical proficiency; training will be necessary to ensure effective system usage. 
+
+Usability Influence: Seek a user-friendly interface that simplifies administrative tasks, appointment scheduling, and data entry.
+
+3. Pet Owners: 
+
+Educational Level: Diverse educational backgrounds, varying from minimal formal education to advanced degrees. 
+
+Experience: Experience levels with pet care can vary widely, from first-time pet owners to experienced ones. 
+
+Technical Expertise: A wide range, but generally familiar with basic technology usage computer. 
+
+Usability Influence: Require an intuitive interface that provides easy access to their pet's medical information, appointments, and predictive analysis insights. 
+
 ### 1.3.4. Limitations
+
+## Regulatory Policies: 
+
+* Privacy Regulations: Compliance with data protection, is critical to ensure the security and privacy of pet and owner information. 
+
+## Hardware Limitations: 
+
+* Device Compatibility: The system relies on standard web browsers and requires devices capable of rendering modern web interfaces. 
+
+##  Parallel Operation: 
+
+* Concurrent User Handling: The system must efficiently manage multiple users accessing and updating data simultaneously to avoid data conflicts and performance degradation. 
+
+## Control Functions: 
+
+* User Roles and Permissions: Implementing robust access controls is essential to ensure that users have appropriate levels of access based on their roles. 
+
+## Quality Requirements: 
+
+* Reliability: The system must be highly reliable to prevent data loss or system downtime that could affect pet care. 
+
+* Accuracy: The predictive disease analysis feature's accuracy directly impacts the quality of medical insights provided. 
+
+## Criticality of the Application: 
+
+* Health Impact: Errors in medical data or predictions can lead to incorrect treatments, affecting the health and well-being of pets. 
+
+## Safety and Security Considerations: 
+
+* Data Security: Implementing robust encryption and access controls is essential to safeguard sensitive pet and owner information. 
+
+* Predictive Model Accuracy: Ensuring the accuracy of predictive disease analysis is crucial to prevent incorrect treatment decisions. 
+
+## Physical/Mental Considerations: 
+
+* Accessibility: Designing the user interface with accessibility features ensures users with disabilities can effectively use the system. 
+
+* User-Friendly Interface: An intuitive interface caters to users with varying levels of computer literacy. 
+
+
 ## 1.4. Definitions
 
+ABBREVIATIONS 
+
+FR (Functional Requirement): function performed by the system 
+
+UR: Usability Requirement 
+
+PR. Performance Requirement 
+
+LDR: Logical Database Requirement 
+
+EIR: External Interphase Requirement 
+
+DC: Design Constraint 
+
+MVP (Minimum Viable Product): product with the basic characteristics to satisfy the needs of users. 
+
+XSS (Cross-Site Scripting): It is a common security vulnerability in web applications. 
+
+CSS (Cascading Style Sheets): It is a design language used in web development to control the presentation and visual appearance of HTML pages. 
+
+SQL (Structured Query Language): It is a programming language used to manage and manipulate relational databases. 
+
+HTTPS (Hypertext Transfer Protocol Secure): It is a communication protocol used on the Internet to ensure the security and privacy of information transmitted between a web browser and a server. 
+
+PX: Pixels 
+
+MB (Megabyte): A megabyte is a unit of measurement of information or storage. 
+
+JPEG (Joint Photographic Experts Group): JPEG is a lossy compression format, which means that it reduces file size by removing certain information from the image. 
+
+PNG (Portable Network Graphics): PNG is a lossless compression format, which means that it preserves all the original image information without loss of quality. 
+
+DOMAIN 
+
+User: a person who uses doggy care from their browser, it can be a veterinarian or a client. 
+
+Client: user that has a dog and recurs to the vets. 
+
+Dog: client pet. 
+
+Clinic: place where users go to appointments with their dogs. 
+
+Diseases: health problems that dogs can have. 
+
+Treatments: help cure dog diseases. 
+
+Vet: user in charge of treatment and appointments of dogs. 
+
+Entity: an entity refers to a real-world object or concept that we need to store information about 
+
+Django, Python and HTML: Terms and programs used in web development. 
+
+ 
 
 # 2. References
 Leading medical professionals, including physicians, dentists, and veterinarians, concur unequivocally on the paramount significance of routine checkups as the bedrock of optimal pet well-being. This shared perspective underscores the critical value of early disease detection and prompt intervention, illustrating how these proactive measures can delineate the demarcation between comfort and discomfort, and even life and mortality, for our cherished pets.
