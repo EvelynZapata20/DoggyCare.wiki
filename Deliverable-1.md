@@ -434,5 +434,4 @@ The information sources for this context include:
 **Regulatory Compliance:** The software's development must adhere to industry-specific standards and regulations governing veterinary practices and data protection. This ensures the technical architecture aligns with legal and ethical considerations, fostering user trust and data security.
 
 # 4. Video
-
-https://ww[DoggyCare Video](https://www.youtube.com/watch?v=bUsnGLT_yXM)
+[DoggyCare Video](https://www.youtube.com/watch?v=bUsnGLT_yXM)
