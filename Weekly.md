@@ -45,9 +45,9 @@ _Control Meeting:_ Monday 2:00 pm
 - An obstacle can be finding concise information that uses metrics appropriately and the proper use of django's default files to achieve the proposed functionalities.
 
 ## Julián Agudelo Cifuentes
--Last Week I worked in the derivable, filling all the requirements left for complete de delivery, I work in the video and edition of it, I participate in the product Overview of our project and the high-level Desing, we work correcting the domain problem.
--This Week I will work in the code of the projet of the user registration for separate the client, and the veterinary views.
--The problems I had this week was I don’t know so much HTML and CSS but I see differents source to learn.
+- Last Week I worked in the derivable, filling all the requirements left for complete de delivery, I work in the video and edition of it, I participate in the product Overview of our project and the high-level Desing, we work correcting the domain problem.
+- This Week I will work in the code of the projet of the user registration for separate the client, and the veterinary views.
+- The problems I had this week was I don’t know so much HTML and CSS but I see differents source to learn.
 
 ## Emanuel Patiño Vera
 - Last week I worked on deliverable 1 Introduction(scope and definitions section). I Listed performance, usability, database, external interface requirements and complement and review the requirements made in previous weeks. In addition, I complemented the problem domain. I also participated in the coding of our window to present in the first presentation. Finally i participated in the video record of the deliverable.
