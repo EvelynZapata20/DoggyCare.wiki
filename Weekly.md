@@ -5,10 +5,6 @@ _Planning Meeting:_ Friday 9:45 am
 _Control Meeting:_ Monday 2:00 pm
 
 # Second Week: Thursday July 27th 
--Last Week I worked in the derivable, filling all the requirements left for complete de delivery, I work in the video and edition of it, I participate in the product Overview of our project and the high-level Desing, we work correcting the domain problem.
--This Week I will work in the code of the projet of the user registration for separate the client, and the veterinary views.
--The problems I had this week was I don’t know so much HTML and CSS but I see differents source to learn.
-
 ## Evelyn Alejandra Zapata Tobón
 - Last week I join a team and propose one project idea.
 - This week I will create the project repository, contribute to the visioning board with the vision and the "need" section, list 7 functional requirements and make their respective priorization, and collect information to give context to the problem.
@@ -26,7 +22,6 @@ _Control Meeting:_ Monday 2:00 pm
 
 
 # Third Week: Thursday August 03rd
-
 ## Evelyn Alejandra Zapata Tobón
 - Last week I made 7 functional requirements, my part of the visioning board and the description of the project in the repository.
 - This week I will make the design prototype of the web page and setting up the project framework in Django, I will verify whether the requirements meet the template parameters and make their respective description for the backlog, list two requirements for each topic (non-functional, database, usability, etc) and I will take out my top 12 requirements.
@@ -44,13 +39,15 @@ _Control Meeting:_ Monday 2:00 pm
 
 
 # Fourth Week: Thursday August 10th
-
 ## Evelyn Alejandra Zapata Tobón
 - Last week I started the design prototype of the web page, checked the system requirements structure, and set up the project framework in Django.
 - This week I will finish the design of the prototype, I will carry out the purpose of the introduction, the collection of information in a quantitative way for the references and the design constraints, I will make the code for the veterinarian dashboard that will show the image and information of the dogs registered in the database, and finally I'll modify django's default user fields through their models.
 - An obstacle can be finding concise information that uses metrics appropriately and the proper use of django's default files to achieve the proposed functionalities.
 
 ## Julián Agudelo Cifuentes
+-Last Week I worked in the derivable, filling all the requirements left for complete de delivery, I work in the video and edition of it, I participate in the product Overview of our project and the high-level Desing, we work correcting the domain problem.
+-This Week I will work in the code of the projet of the user registration for separate the client, and the veterinary views.
+-The problems I had this week was I don’t know so much HTML and CSS but I see differents source to learn.
 
 ## Emanuel Patiño Vera
 - Last week I worked on deliverable 1 Introduction(scope and definitions section). I Listed performance, usability, database, external interface requirements and complement and review the requirements made in previous weeks. In addition, I complemented the problem domain. I also participated in the coding of our window to present in the first presentation. Finally i participated in the video record of the deliverable.
