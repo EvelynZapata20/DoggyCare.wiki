@@ -5,6 +5,9 @@ _Planning Meeting:_ Friday 9:45 am
 _Control Meeting:_ Monday 2:00 pm
 
 # Second Week: Thursday July 27th 
+-Last Week I worked in the derivable, filling all the requirements left for complete de delivery, I work in the video and edition of it, I participate in the product Overview of our project and the high-level Desing, we work correcting the domain problem.
+-This Week I will work in the code of the projet of the user registration for separate the client, and the veterinary views.
+-The problems I had this week was I don’t know so much HTML and CSS but I see differents source to learn.
 
 ## Evelyn Alejandra Zapata Tobón
 - Last week I join a team and propose one project idea.
