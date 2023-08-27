@@ -2,7 +2,7 @@
 
 ## 1.1. Purpose
 
-The purpose of Doggy Care is to establish an innovative and comprehensive platform that enhances the interaction and collaboration between dog owners and veterinary clinics. The software aims to address the current gaps in pet care management by offering predictive health reports, personalized recommendations, and streamlined appointment management, creating a seamless ecosystem that optimizes pet care management, enriches the owner-veterinarian relationship, and promotes the overall well-being of dogs
+The purpose of Doggy Care is to establish an innovative and comprehensive platform that enhances the interaction and collaboration between dog owners and veterinary clinics. The software aims to address the current gaps in pet care management by providing medical records management, personalized recommendations, and streamlined appointment management, creating a seamless ecosystem that optimizes pet care management, enriches the owner-veterinarian relationship, and promotes the overall well-being of dogs.
 
 ## 1.2. Scope
 
@@ -322,15 +322,15 @@ The information sources for this context include:
 |  ID  | Requirement |
 | ---- | ------------- |
 | FR01 | As soon as the user logs in, the system shall provide the user with the ability to choose the tab related to their pet's information that they want to see, the available tabs for the user to choose from are pet profile, health predictions or specific appointments.   |
-| FR02 | After selecting a dog, the system shall be able to make predictions about its health by analyzing the pet's medical history, including past illnesses and treatments, as well as the data of other dogs with similarities.  |
+| FR02 | After selecting a dog, the system shall be able to offer health recommendations by analyzing the pet's medical history, including past illnesses and treatments, offering general guidelines for optimal dog care.  |
 | FR03 | During the pet registration process, the system shall enable the veterinary clinic staff to verify the owner's registration status within the system through a list of the registered owners.  |
 | FR04 | The system shall provide the vets with the ability to register the client's pets, providing details such as name, photo, breed, birthdate, gender, medical history, vaccines and extra info.   |
 | FR05 | The system shall provide the clients with the ability to perform searches based on their dog’s breed, birthdate, and medical history to obtain a list of possible associated diseases or common health issues.  |
 | FR06 | The website shall be able to show all information about the veterinary to the user like the address phone number, and all the basic information.  |
-| FR07 | if the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info).|
+| FR07 | If the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info).|
 | FR08 |  If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password.  |
 | FR09 | The system should provide the clinics with the ability to schedule user appointments if and only if the appointment date is greater than the current date.  |
-| FR10 | After generating health predictions about a dog's well-being, the system should display them in descending order of likelihood, starting with the most probable predictions, and including the corresponding preventive measures for the predictions.  |
+| FR10 | After generating health recommendations about a dog's well-being, the system should display them in descending order of importance, starting with those that can have a great impact on the dog's health, and moving towards those of relatively minor importance. |
 | FR11 | After reading the dog’s information, the system should provide detailed information about the services offered by the veterinary clinics (the available treatments).  |
 | FR12 | The system should provide the veterinary clinics with the ability to access an administration panel where they can manage their client and pet information. |
 | FR13 | The system should provide the users with the ability to access an administration panel where they can manage their personal info. |
