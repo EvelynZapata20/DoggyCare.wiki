@@ -65,3 +65,15 @@ _Control Meeting:_ Monday 2:00 pm
 - Last week we presented our first sprint and the functional advances of our application, we also received feedback from the teacher Paola Vallejo to improve and correct our project. In addition, I did the project retrospective of the sprint 1 and corrected the preventive and predictive health aspects. I also held a meeting with the members of the project management group for support with our project
 - This week I will carry out advances in the web search system, in addition to this I will start with the first steps in the disease prevention system based on pet data.
 - I found some conflicts in the definition of our requirements, as they were too complex for the conditions we presented. To solve this, we will adapt our application towards a preventive and non-predictive approach.
+
+# Fifth Week: Thursday August 17th
+## Evelyn Alejandra Zapata Tobón
+
+
+## Julián Agudelo Cifuentes
+
+
+## Emanuel Patiño Vera
+- Last week we presented our first sprint and the functional advances of our application, we also received feedback from the teacher Paola Vallejo to improve and correct our project. In addition, I did the project retrospective of the sprint 1 and corrected the preventive and predictive health aspects. I also held a meeting with the members of the project management group for support with our project
+- This week I will carry out advances in the web search system, in addition to this I will start with the first steps in the disease prevention system based on pet data.
+- I found some conflicts in the definition of our requirements, as they were too complex for the conditions we presented. To solve this, we will adapt our application towards a preventive and non-predictive approach.
