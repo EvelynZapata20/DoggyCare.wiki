@@ -321,27 +321,26 @@ The information sources for this context include:
 ## 3.2. Functions
 |  ID  | Requirement |
 | ---- | ------------- |
-| FR01 | As soon as the user logs in, the system shall provide the user with the ability to choose the tab related to their pet's information that they want to see, the available tabs for the user to choose from are pet profile, health predictions or specific appointments.   |
-| FR02 | After selecting a dog, the system shall be able to offer health recommendations by analyzing the pet's medical history, including past illnesses and treatments, offering general guidelines for optimal dog care.  |
-| FR03 | During the pet registration process, the system shall enable the veterinary clinic staff to verify the owner's registration status within the system through a list of the registered owners.  |
-| FR04 | The system shall provide the vets with the ability to register the client's pets, providing details such as name, photo, breed, birthdate, gender, medical history, vaccines and extra info.   |
-| FR05 | The system shall provide the clients with the ability to perform searches based on their dog’s breed, birthdate, and medical history to obtain a list of possible associated diseases or common health issues.  |
-| FR06 | The website shall be able to show all information about the veterinary to the user like the address phone number, and all the basic information.  |
-| FR07 | If the user doesn’t have an account, then the system should provide the users with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, cellphone, address, e-mail, user type, password and extra personal info).|
-| FR08 |  If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password.  |
-| FR09 | The system should provide the clinics with the ability to schedule user appointments if and only if the appointment date is greater than the current date.  |
-| FR10 | After generating health recommendations about a dog's well-being, the system should display them in descending order of importance, starting with those that can have a great impact on the dog's health, and moving towards those of relatively minor importance. |
-| FR11 | After reading the dog’s information, the system should provide detailed information about the services offered by the veterinary clinics (the available treatments).  |
-| FR12 | The system should provide the veterinary clinics with the ability to access an administration panel where they can manage their client and pet information. |
-| FR13 | The system should provide the users with the ability to access an administration panel where they can manage their personal info. |
-| FR14 | The website should provide the user with the ability to communicate with the veterinary, the veterinary would select the opening hours they respond to this chat.  |
-| FR15 | If the user can’t attend an appointment in the veterinary, the website should provide the user with the ability to cancel a date that was programmed by the veterinary or the user. |
-| FR16 | After accessing a veterinary clinic or service, the system could provide the user with an interactive form that allows them to submit reviews, feedback, and ratings for the veterinary clinics and services they have used, as well as rate the professionals who provided the service.   |
-| FR17 | The system could include a data export feature for clinics that allows them to generate and download comprehensive reports on their patients' health trends, including relevant and detailed information like medical history, medication records, immunizations, and treatment progress.   |
-| FR18 |  If the client's pet has the possibility of suffering from a disease, the system could send a notification to the principal DoggyCare page reminding the client about preventive care for his pet.  |
-| FR19 | The service could provide a space for the veterinary where they can post important information for the users. |
-| FR20 | The service could provide the user with the ability to take a virtual appointment for his pet in the veterinary, the user can take one virtual appointment only if the veterinary provides this type of service.  |
-| FR21 | The service could be able to show the different types of appointments the user can select for his pet. |
+| FR01 | As soon as the dog owner logs in, the system shall provide them with the ability to choose the tab related to their dog's information that they want to see, the available tabs for the dog owner to choose from are account, dogs and appointments. |
+| FR02 | After the user select a dog’s recommendation option, the system shall generate health recommendations by analyzing the dog's medical record, including past illnesses and treatments, offering general guidelines for optimal dog care. |
+| FR03 | The system shall provide the vet with the ability to access to the medical record of each dog to manage the medical appointments that the dog had attended, the appointments fields will be date, type, symptoms, treatment, and recommendations.  |
+| FR04 | During the dog registration process, the system shall verify the dog owner's registration status through the identification document. |
+| FR05 | The system shall provide the vet with the ability to register the owner's pets, providing details such as photo, name, owner, birthdate, breed, gender and weight. |
+| FR06 | The system shall provide the user with the ability to perform searches based on filters that contain the fields of each tab. |
+| FR07 | 7.	The system shall provide the dog owner with the ability to see the information about all the registered clinics with a dashboard that includes their photo, address, ID, opening hours and rating. |
+| FR08 |  If the user doesn’t have an account, then the system should provide the user with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, address, e-mail, password).  |
+| FR09 | If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password. |
+| FR10 | The system should provide the vet with the ability to manage the dog’s vaccination card trough an option within the medical record, that will allow them to see the basic vaccination shots and mark which one has already been applied. |
+| FR11 | The system should provide the vet with the ability to schedule user appointments if and only if the appointment date is greater than the current date. |
+| FR12 | After generating health recommendations about a dog's well-being, the system should display them in descending order of importance, starting with those that can have a great impact on the dog's health, and moving towards those of relatively minor importance. |
+| FR13 | The system should provide the dog owner with the ability to see the information about the services offered by the veterinary clinics, like the available treatments. |
+| FR14 | The system should provide the vet with the ability to access an administration panel where they can edit their dog’s information.  |
+| FR15 | The system should provide the user with the ability to access an administration panel where they can edit their personal info. |
+| FR16 | 16.	If the dog owner can’t attend an appointment in the veterinary, the system should provide the dog owner with the ability to cancel a date that was programmed by the vet or themselves if and only if the current date is before the appointment’s date. |
+| FR17 | After accessing a vet service, the system could provide the dog owner with a form that allows them to submit reviews, feedback, and ratings for the services they have used.  |
+| FR18 | The system could include a data export feature for vets that allows them to download information within the medical record including the vaccination card. |
+| FR19 | If there are missing treatments, appointments or vaccines in the medical record of a dog, then the system could send notifications to the dog owner to remember them to complete those items. |
+| FR20 | The system could provide the vet with the ability to post important information about their clinic in a news panel. |
 ## 3.3. Usability Requirements 
 |  ID  | Requirement |
 | ---- | ------------- |
