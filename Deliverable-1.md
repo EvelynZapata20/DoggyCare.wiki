@@ -321,12 +321,12 @@ The information sources for this context include:
 ## 3.2. Functions
 |  ID  | Requirement |
 | ---- | ------------- |
-| FR01 | As soon as the dog owner logs in, the system shall provide them with the ability to choose the tab related to their dog's information that they want to see, the available tabs for the dog owner to choose from are account, dogs and appointments. |
+| FR01 | As soon as the dog owner logs in, the system shall provide the dog owner with the ability to visualize its dog's information (by selecting the tab related to the dog's information, the available tabs for the dog owner to choose from are account, dogs and appointments). |
 | FR02 | After the user select a dog’s recommendation option, the system shall generate health recommendations by analyzing the dog's medical record, including past illnesses and treatments, offering general guidelines for optimal dog care. |
 | FR03 | The system shall provide the vet with the ability to access to the medical record of each dog to manage the medical appointments that the dog had attended, the appointments fields will be date, type, symptoms, treatment, and recommendations.  |
 | FR04 | During the dog registration process, the system shall verify the dog owner's registration status through the identification document. |
 | FR05 | The system shall provide the vet with the ability to register the owner's pets, providing details such as photo, name, owner, birthdate, breed, gender and weight. |
-| FR06 | The system shall provide the user with the ability to perform searches based on filters that contain the fields of each tab. |
+| FR06 | The system shall provide the user with the ability to perform searches based on filters that contain the fields of each tab (date, appointment type, dog name, owner name, recommendations). |
 | FR07 | 7.	The system shall provide the dog owner with the ability to see the information about all the registered clinics with a dashboard that includes their photo, address, ID, opening hours and rating. |
 | FR08 |  If the user doesn’t have an account, then the system should provide the user with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, address, e-mail, password).  |
 | FR09 | If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password. |
