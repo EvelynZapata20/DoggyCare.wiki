@@ -327,7 +327,7 @@ The information sources for this context include:
 | FR04 | During the dog registration process, the system shall verify the dog owner's registration status through the identification document. |
 | FR05 | The system shall provide the vet with the ability to register the owner's pets, providing details such as photo, name, owner, birthdate, breed, gender and weight. |
 | FR06 | The system shall provide the user with the ability to perform searches based on filters that contain the fields of each tab (date, appointment type, dog name, owner name, recommendations). |
-| FR07 | 7.	The system shall provide the dog owner with the ability to see the information about all the registered clinics with a dashboard that includes their photo, address, ID, opening hours and rating. |
+| FR07 | The system shall provide the dog owner with the ability to see the information about all the registered clinics with a dashboard that includes their photo, address, ID, opening hours and rating. |
 | FR08 |  If the user doesn’t have an account, then the system should provide the user with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, address, e-mail, password).  |
 | FR09 | If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password. |
 | FR10 | The system should provide the vet with the ability to manage the dog’s vaccination card trough an option within the medical record, that will allow them to see the basic vaccination shots and mark which one has already been applied. |
