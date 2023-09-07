@@ -86,3 +86,12 @@ _Control Meeting:_ Monday 2:00 pm
 
 
 ## Emanuel Patiño Vera
+
+# Eighth Week: Thursday September 07th
+## Evelyn Alejandra Zapata Tobón
+
+
+## Julián Agudelo Cifuentes
+
+
+## Emanuel Patiño Vera
