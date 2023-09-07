@@ -56,7 +56,9 @@ _Control Meeting:_ Monday 2:00 pm
 
 # Fifth Week: Thursday August 17th
 ## Evelyn Alejandra Zapata Tobón
-
+- Last week, I made the presentation of the first sprint of DoggyCare, during this presentation, I received valuable comments from the teacher, with which I will be able to improve aspects of the project, especially the change of focus from predictive medicine to preventive medicine, which will mitigate the risks in the project development. In addition, I had a meeting with the project management team to introduce them to the project and receive their suggestions.
+- This week, I will do the sprint retrospective, documenting best practices, process improvements, and process-related issues in our project's wiki. After completing the retrospective, I will move on to the planning phase of the second sprint for the project. This planning phase will involve correcting errors in specific requirements, especially those impacted by the change in focus, and selecting the requirements for which I will be responsible.
+- An obstacle could be that changes arise in the requirements that are interconnected with those that will be modified.
 
 ## Julián Agudelo Cifuentes
 
@@ -68,19 +70,17 @@ _Control Meeting:_ Monday 2:00 pm
 
 # Sixth Week: Thursday August 24th
 ## Evelyn Alejandra Zapata Tobón
-
+- Last week, I did the sprint retrospective and recorded it on the project's wiki. Also I selected the requirements I would be responsible for, those related to some of the CRUD functions that the veterinarian can perform, such as patient registration, editing, updating, and viewing.
+- This week, I'll focus on creating the base layout of the vet app, including the navigation bar that will allow vets to navigate through multiple tabs. In addition, I will start the development of the pages corresponding to my assigned requirements, which will be "Patients", "New Patient" and "Dog Profile".
+- A potential obstacle this week could be reaching a consensus with the team on the timing of development tasks.
 
 ## Julián Agudelo Cifuentes
 
 
 ## Emanuel Patiño Vera
-- Last week we presented our first sprint and the functional advances of our application, we also received feedback from the teacher Paola Vallejo to improve and correct our project. In addition, I did the project retrospective of the sprint 1 and corrected the preventive and predictive health aspects. I also held a meeting with the members of the project management group for support with our project
-- This week I will carry out advances in the web search system, in addition to this I will start with the first steps in the disease prevention system based on pet data.
-- I found some conflicts in the definition of our requirements, as they were too complex for the conditions we presented. To solve this, we will adapt our application towards a preventive and non-predictive approach.
 
 # Seventh Week: Thursday August 31th
 ## Evelyn Alejandra Zapata Tobón
-
 
 ## Julián Agudelo Cifuentes
 
