@@ -41,34 +41,31 @@ The system won’t have payment processing for veterinary services and treatment
 # Domain Model
 
 ## Business rules:
-* **User:** Name, age, identification, telephone number, cell phone number, address, e-mail, password
-* **Client:** Number of dogs, history.
-* **Dog:** client identification, name, ID, breed, age, gender, weight, medical history, vaccines, extra info.
-* **Medical History:** Dog ID, diseases, treatments, appointments, medical tests.
-* **Vet:** Specialty, experience, clinics.
-* **Appointments:** Time, date, client name, dog name, vet name, place, type.
-* **Diseases:** Name, Risk, Symptom, frequency, Description, Treatment.
-* **Treatment:** Name, Description, Duration, Price, Availability.
-* **Clinic:** Name, Address, ID, Specialty, Opening hours, valoration.
+* **Dog owner:** Name, birthdate, identification, telephone number, address, e-mail, password,clinic, rating.
+* **Dog:** dog owner identification, name, ID, breed, birthdate, gender, weight, vaccines, image.
+* **Medical Record:** Dog ID, symtoms, treatments, recommendations, date, appointment type.
+* **Vet:** Name, age, identification, telephone number, e-mail, password, Specialty, experience, clinic, rating.
+* **Appointments:** Time, date, dog owner name, vet name, clinic, type, id.
+* **Treatment:** id, Name, Description, Duration, Price, Availability, clinic.
+* **Clinic:** Name, Address, ID, Specialty, Opening hours, rating, photo.
+* **Vaccination Card:** ID, dog_id, rabies, canine distemper, parvovirus, adenovirus, adenovirus2, parainfuenza, bordotela, lyme, canine influenza.
+* **News:** ID, header, body, date, time, vet_id.
 
 ## Relations
 
 * A user can have multiple dogs
-* A user can have multiple cellphone numbers
-* A user may not have a telephone number
-* A user cannot NOT have identification, name, age, address, e-mail and password
-* A dog cannot NOT have client identification, name, ID, breed, age, gender, medical history, vaccines, weight.
-* A dog has a unique client.
-* A dog has a unique medical history.
-* We need to know the age of a player
+* A user cannot NOT have identification, name, age, address, telephone, e-mail and password
+* A dog cannot NOT have client identification, name, ID, breed, age, gender, vaccines, weight, image.
+* A dog has many medical history.
 * A vet may not have a specialty.
 * The identification is unique for every user.
 * The ID is unique for every dog.
-* The time and date are unique for every appointment.
 * A user can be a vet or/and a client.
 * A client can schedule appointments.
 * A vet can schedule appointments
-* A pet can have one or more Treatments
+* A dog owner can rate clinics and vets
+* A clinic has many dow owners, vets and treatmets.
+* A vet can publish news.
 
 ## Diagram
 
