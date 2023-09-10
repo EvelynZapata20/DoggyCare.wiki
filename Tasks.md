@@ -68,8 +68,7 @@ The system won’t have payment processing for veterinary services and treatment
 * A vet can publish news.
 
 ## Diagram
-
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/140737134/89d7fbbc-63ed-4605-b7ec-65f720f4f9a3)
+![Imagen de WhatsApp 2023-09-10 a las 15 26 05](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/987750fd-d435-400c-9d08-0760764ef933)
 
 
 # High-Level Design
