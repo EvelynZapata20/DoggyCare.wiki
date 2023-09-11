@@ -4,6 +4,7 @@
 
 ## 1.2. Component Diagram
 ![DIAGRAMA COMPONENTES](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/fae85ce9-6ad3-4c94-bb55-5a3b377965cc)
+#### Description 
 
 
 ## 1.3. Data Mode
