@@ -81,6 +81,9 @@ _Control Meeting:_ Monday 2:00 pm
 
 # Seventh Week: Thursday August 31th
 ## Evelyn Alejandra Zapata Tobón
+- Last week I completed the base design elements for our web application, including the navigation bar, and made significant progress in developing the requirements assigned to me: FR01, FR05 and FR14, which covered tasks related to information visualization of the dog, registration, updates and deletions. Additionally I incorporated the filter option on the page for viewing registered dogs.
+- This week, I will focus on improving the web application design prototype and creating the mockup, I will also make the deployment diagram, for the Sprint 2 delivery. I will also complete the development of my requirements.
+- A possible obstacle could be the occurrence of unexpected technical issues or bugs that could slow down the development process.
 
 ## Julián Agudelo Cifuentes
 
@@ -89,7 +92,9 @@ _Control Meeting:_ Monday 2:00 pm
 
 # Eighth Week: Thursday September 07th
 ## Evelyn Alejandra Zapata Tobón
-
+- Last week I created the mockup of the web application, made the deployment diagram, finished the developing of my requirements and record the evidence of their functionality for my part in the video.
+- This week, I will work on the consolidation for Sprint 2 and conduct testing for the functionalities of my requirements, to identify any possible bugs. Additionally, I plan to improve my existing requirements and, if possible, make progress on other requirements.
+- One possible obstacle could be not covering all test cases when testing the implemented functionalities.
 
 ## Julián Agudelo Cifuentes
 
