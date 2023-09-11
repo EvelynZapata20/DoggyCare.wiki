@@ -92,6 +92,9 @@ _Control Meeting:_ Monday 2:00 pm
 
 
 ## Emanuel Patiño Vera
+- Last week I created the "Medical Record" model and set up the Medical Record window for each dog. This window will have all the records of the patients' appointments and treatments, so the veterinarian can have control over them.
+- This week, I will perform the Relational Database Model to achieve persistence in the data of our program. I will also make more advances in the functionality in which I am in charge.
+- An obstacle that I encountered during this week were different errors in the implementation of the html and I wasted too much time solving them since I do not have the necessary experience, I had to resort to many forums and documentation to find the errors.
 
 # Eighth Week: Thursday September 07th
 ## Evelyn Alejandra Zapata Tobón
