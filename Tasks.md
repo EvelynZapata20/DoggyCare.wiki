@@ -77,7 +77,7 @@ The system won’t have payment processing for veterinary services and treatment
 
 
 # Component Diagram
-![Diagrama de componentes ](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/0661b209-2cb7-47ee-9073-aa3f76c2eff0)
+![DIAGRAMA COMPONENTES](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/b6df7f4d-c40c-41a0-a629-6ffce393981d)
 
 # Deployement Diagram
 ![Imagen de WhatsApp 2023-09-10 a las 18 36 59](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/6a3421cf-6c90-4eb2-856a-8a3b5ef549ec)
