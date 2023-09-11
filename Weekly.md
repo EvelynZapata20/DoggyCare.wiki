@@ -78,9 +78,9 @@ _Control Meeting:_ Monday 2:00 pm
 
 
 ## Emanuel Patiño Vera
--Last week I did some research to become even more familiar with the development of the project and the possible tools to use.
--This week, I will focus on starting to develop the medical history functionality.
--An obstacle that I encountered during this week is the difficulty of entering a new environment and developing with elements and tools with which I still do not consider myself very stable.
+- Last week I did some research to become even more familiar with the development of the project and the possible tools to use.
+- This week, I will focus on starting to develop the medical history functionality.
+- An obstacle that I encountered during this week is the difficulty of entering a new environment and developing with elements and tools with which I still do not consider myself very stable.
 
 # Seventh Week: Thursday August 31th
 ## Evelyn Alejandra Zapata Tobón
