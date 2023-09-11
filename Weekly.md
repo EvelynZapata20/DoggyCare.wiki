@@ -106,3 +106,6 @@ _Control Meeting:_ Monday 2:00 pm
 
 
 ## Emanuel Patiño Vera
+- Last week, I created the relational database model, corrected and organized some aspects related to delivery 2. I also developed the entire medical .history window, with the button to create new records and edit existing records, in addition to a tool bar. searches and filters.
+- This week, we will present our second sprint along with the second delivery, I will also advance new functionalities such as clinics.
+- An obstacle that I encountered during this week were different errors when styling the website, since at first I focused on making it functional, but when I gave it a style, it was a little difficult for me to use the CSS, but by resorting to documentation and different tutorials I was able to achieve the desired style.
