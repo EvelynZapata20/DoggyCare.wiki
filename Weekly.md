@@ -61,6 +61,9 @@ _Control Meeting:_ Monday 2:00 pm
 - An obstacle could be that changes arise in the requirements that are interconnected with those that will be modified.
 
 ## Julián Agudelo Cifuentes
+- Last week we presented the first sprint in the class, we changes the function of the predictions in the service to recomendations, because its more easy to develop and we have the first meeting with the group of project management, they will support us in the rest of the development of the service.
+- In this week I will make the corrections of the requirements to change the function of prediction to recomendation, also I will work in the code to improve the style of the page.
+- In this week The biggest obstacle was the changes we will do in the service beacouse is change the main idea for our service, because this leads us to change a lot of documentation
 
 
 ## Emanuel Patiño Vera
@@ -75,8 +78,9 @@ _Control Meeting:_ Monday 2:00 pm
 - A potential obstacle this week could be reaching a consensus with the team on the timing of development tasks.
 
 ## Julián Agudelo Cifuentes
-
-
+- Last week I work in changing the documentation and the requirements we need to change and improve the structure of those, also I learn how to use forms in django.
+- This week I will work in the development of the recomendation function and the vaccination card for the vets.
+- The obstacle of the last week was investigate about django, because this framework has a lot of tools I dont know how tu use but, after read the documentation was more easy to me to start developing in with it.
 ## Emanuel Patiño Vera
 - Last week I did some research to become even more familiar with the development of the project and the possible tools to use.
 - This week, I will focus on starting to develop the Medical Record functionality.
@@ -89,7 +93,9 @@ _Control Meeting:_ Monday 2:00 pm
 - A possible obstacle could be the occurrence of unexpected technical issues or bugs that could slow down the development process.
 
 ## Julián Agudelo Cifuentes
-
+- The last week I worked in the development of the function of the vaccination card and the recomendations for each dog, I did bouth functions but the vaccination card its not finished yet, because I found different problems in the path.
+- This week I will work in the derivable 2, I will wokr in the component diagram recording and editing the video for the next delivery.
+- The biggest problem was the vaccination card, because I didn't get that one dog has only one vaccination card.
 
 ## Emanuel Patiño Vera
 - Last week I created the "Medical Record" model and set up the Medical Record window for each dog. This window will have all the records of the patients' appointments and treatments, so the veterinarian can have control over them.
@@ -103,6 +109,9 @@ _Control Meeting:_ Monday 2:00 pm
 - One possible obstacle could be not covering all test cases when testing the implemented functionalities.
 
 ## Julián Agudelo Cifuentes
+- Last week I finish the component diagram and I fix the problem with the vaccination card and finally we record the video in the university
+- This week I will finish the recomendation function for show the user all the basics recomendations based in the vaccination card and add style for thos function
+- The problem of this week was the component diagram because I seach about it and you can find a lot of different information about it, and the correct representation, I talk with Paola to solve this doubt I had about this UML diagram.
 
 
 ## Emanuel Patiño Vera
