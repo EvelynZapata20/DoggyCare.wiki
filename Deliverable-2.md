@@ -5,6 +5,7 @@
 ## 1.2. Component Diagram
 ![DIAGRAMA COMPONENTES](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/fae85ce9-6ad3-4c94-bb55-5a3b377965cc)
 #### Description 
+This component diagram have 2 big components, the dogs and the accounts the accounts are the vets and the dog owners there are all the function they can do like, login, register, search dog, ..., and the unique funtions for each type of account, like rate for the dog owner, or create a medical record for the vet, also the dog is a important component because save and relates all the information of the dog.
 
 
 ## 1.3. Data Mode
