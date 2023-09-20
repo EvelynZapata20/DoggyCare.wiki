@@ -118,3 +118,18 @@ _Control Meeting:_ Monday 2:00 pm
 - Last week, I created the relational database model, corrected and organized some aspects related to delivery 2. I also developed the entire medical history window, with the button to create new records and edit existing records, in addition to a tool bar searches and filters.
 - This week, we will present our second sprint along with the second delivery, I will also advance new functionalities such as clinics.
 - An obstacle that I encountered during this week were different errors when styling the website, since at first I focused on making it functional, but when I gave it a style, it was a little difficult for me to use the CSS, but by resorting to documentation and different tutorials I was able to achieve the desired style.
+
+# Ninth Week: Thursday September 07th
+## Evelyn Alejandra Zapata Tobón
+
+
+## Julián Agudelo Cifuentes
+
+
+
+## Emanuel Patiño Vera
+- Last week we presented our second review and received the recommendations and corrections to continue our project. Additionally, we did the sprint retrospective to be able to continue development.
+
+This week I will do the planning and start with the correction and suggestions for the functionality of the dogs' medical history.
+
+We presented certain difficulties when properly defining how we would implement the corrections (especially in the vaccine card) but we defined a goal and we will start from there to achieve the objective. Also, we do not feel comfortable with the graphic design of the page, which is why we plan to change it.
