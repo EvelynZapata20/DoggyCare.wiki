@@ -130,6 +130,6 @@ _Control Meeting:_ Monday 2:00 pm
 ## Emanuel Patiño Vera
 - Last week we presented our second review and received the recommendations and corrections to continue our project. Additionally, we did the sprint retrospective to be able to continue development.
 
-This week I will do the planning and start with the correction and suggestions for the functionality of the dogs' medical history.
+- This week I will do the planning and start with the correction and suggestions for the functionality of the dogs' medical history.
 
-We presented certain difficulties when properly defining how we would implement the corrections (especially in the vaccine card) but we defined a goal and we will start from there to achieve the objective. Also, we do not feel comfortable with the graphic design of the page, which is why we plan to change it.
+- We presented certain difficulties when properly defining how we would implement the corrections (especially in the vaccine card) but we defined a goal and we will start from there to achieve the objective. Also, we do not feel comfortable with the graphic design of the page, which is why we plan to change it.
