@@ -1,8 +1,8 @@
 Summary of weekly team meetings and activities to do.
 
 **Meeting Times:**  
-_Planning Meeting:_ Friday 9:45 am  
-_Control Meeting:_ Monday 2:00 pm
+_Planning Meeting:_ Thursday 4:00 PM  
+_Control Meeting:_ Monday 4:00 PM
 
 # Second Week: Thursday July 27th 
 ## Evelyn Alejandra Zapata Tobón
