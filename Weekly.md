@@ -133,3 +133,9 @@ _Control Meeting:_ Monday 4:00 PM
 - This week I will do the planning and start with the correction and suggestions for the functionality of the dogs' medical history.
 
 - We presented certain difficulties when properly defining how we would implement the corrections (especially in the vaccine card) but we defined a goal and we will start from there to achieve the objective. Also, we do not feel comfortable with the graphic design of the page, which is why we plan to change it.
+
+#Tenth week, Thursday, September 14th
+##Emanuel Patiño Vera
+-During the previous week, I made corrections to my sprint's previous functionalities, such as standardizing the types of appointments.
+-This week, I plan to make some changes to the graphical interface of the page, as I don't find the current style of some forms very aesthetically pleasing.
+-I didn't encounter many problems since I worked on the existing foundation and made changes based on it.
