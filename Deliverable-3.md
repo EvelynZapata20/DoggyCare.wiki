@@ -1,6 +1,6 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/aecb0e8e-0a6e-41fb-bfce-c10e55d43e1c)
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/29e47684-d31c-4479-84cd-c82c0a804eac)
 ## 1.2. Component Diagram
 ## 1.3. Data Model
 ### 1.3.1. Relational Database Model (RDS)
