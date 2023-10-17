@@ -146,3 +146,10 @@ _Control Meeting:_ Monday 4:00 PM
 - The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing.
 - This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website.
 - I didn't encounter many problems because I worked on the existing foundation. I faced several issues with the implementation of graphical elements in JavaScript since I haven't worked with it much, but I managed to resolve them with examples from the internet and by using CSS for additional styling.
+
+# Twelfth week, Thursday, September 28th
+
+## Emanuel Patiño Vera
+- The previous week, I began with an implementation of the clinic profiles, creating some clinics manually in our application.
+- This week, I will work on the functionality for editing clinics and treatment management by veterinarians, as well as defining the corporate image for DoggyCare (logo and slogan).
+- During this week, I didn't encounter major issues as it was more of a research and experimentation week to determine the best way to implement my functionality.
