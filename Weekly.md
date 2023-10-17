@@ -153,3 +153,12 @@ _Control Meeting:_ Monday 4:00 PM
 - The previous week, The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
 - This week, This week, I will make some changes to perfect my functionalities and make corrections to the diagram or relational models of our website.
 - During this week, I encountered several issues while granting the necessary permissions to some veterinarians so that they could edit clinics and add new treatments. I managed to resolve them, although it took a lot of my time, and I had to rely on existing projects and internet forums for guidance.
+
+# Thirteenth week, Thursday, October 19
+
+## Emanuel Patiño Vera
+- During the previous week, I made small changes to improve the functionalities and completed corrections to the relational model, as well as finishing some aspects of the third delivery.
+- This week, I will give a presentation for sprint 3 and receive feedback from the professor. Additionally, we will conduct a retrospective of this sprint.
+- I didn't encounter significant issues as I focused more on documentation and making minor adjustments.
+
+
