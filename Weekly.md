@@ -139,3 +139,10 @@ _Control Meeting:_ Monday 4:00 PM
 - During the previous week, I made corrections to my sprint's previous functionalities, such as standardizing the types of appointments.
 - This week, I plan to make some changes to the graphical interface of the page, as I don't find the current style of some forms very aesthetically pleasing.
 - I didn't encounter many problems since I worked on the existing foundation and made changes based on it.
+
+# Eleventh week, Thursday, September 21
+
+## Emanuel Patiño Vera
+- The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing.
+- This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website.
+- I didn't encounter many problems because I worked on the existing foundation. I faced several issues with the implementation of graphical elements in JavaScript since I haven't worked with it much, but I managed to resolve them with examples from the internet and by using CSS for additional styling.
