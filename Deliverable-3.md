@@ -11,7 +11,6 @@
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/2b975447-0460-4a34-837b-6c6cc860d63c" width="900" height="auto">
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/87f136ad-5765-442e-92b2-585cf6f51d4b" width="900" height="auto">
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/1e72a657-00da-4c8a-8943-8e5e1b668f1d" width="900" height="auto">
-<img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/0a319ac1-3936-4823-9643-8f9647e52b2f" width="900" height="auto">
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a2a7cee4-072a-483e-9381-d9f4f9fc1c79" width="900" height="auto">
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/665b0ac1-9778-4701-bd8d-1756c6eb9c36" width="900" height="auto">
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/899ae3e0-7f64-4892-a37b-94848e5c9bdd" width="900" height="auto">
