@@ -143,13 +143,13 @@ _Control Meeting:_ Monday 4:00 PM
 # Eleventh week, Thursday, September 28th
 
 ## Emanuel Patiño Vera
-- The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing.
-- This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website.
+- The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing. I began with an implementation of the clinic profiles, creating some clinics manually in our application.
+- This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website. And I will work on the functionality for editing clinics and treatment management by veterinarians.
 - I didn't encounter many problems because I worked on the existing foundation. I faced several issues with the implementation of graphical elements in JavaScript since I haven't worked with it much, but I managed to resolve them with examples from the internet and by using CSS for additional styling.
 
 # Twelfth week, Thursday, October 5th
 
 ## Emanuel Patiño Vera
-- The previous week, I began with an implementation of the clinic profiles, creating some clinics manually in our application.
-- This week, I will work on the functionality for editing clinics and treatment management by veterinarians, as well as defining the corporate image for DoggyCare (logo and slogan).
-- During this week, I didn't encounter major issues as it was more of a research and experimentation week to determine the best way to implement my functionality.
+- The previous week, The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
+- This week, This week, I will make some changes to perfect my functionalities and make corrections to the diagram or relational models of our website.
+- During this week, I encountered several issues while granting the necessary permissions to some veterinarians so that they could edit clinics and add new treatments. I managed to resolve them, although it took a lot of my time, and I had to rely on existing projects and internet forums for guidance.
