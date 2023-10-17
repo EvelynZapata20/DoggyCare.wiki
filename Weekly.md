@@ -119,7 +119,7 @@ _Control Meeting:_ Monday 4:00 PM
 - This week, we will present our second sprint along with the second delivery, I will also advance new functionalities such as clinics.
 - An obstacle that I encountered during this week were different errors when styling the website, since at first I focused on making it functional, but when I gave it a style, it was a little difficult for me to use the CSS, but by resorting to documentation and different tutorials I was able to achieve the desired style.
 
-# Ninth Week: Thursday September 07th
+# Ninth Week: Thursday September 14th
 ## Evelyn Alejandra Zapata Tobón
 
 
@@ -134,20 +134,20 @@ _Control Meeting:_ Monday 4:00 PM
 
 - We presented certain difficulties when properly defining how we would implement the corrections (especially in the vaccine card) but we defined a goal and we will start from there to achieve the objective. Also, we do not feel comfortable with the graphic design of the page, which is why we plan to change it.
 
-# Tenth week, Thursday, September 14th
+# Tenth week, Thursday, September 21th
 ## Emanuel Patiño Vera
 - During the previous week, I made corrections to my sprint's previous functionalities, such as standardizing the types of appointments.
 - This week, I plan to make some changes to the graphical interface of the page, as I don't find the current style of some forms very aesthetically pleasing.
 - I didn't encounter many problems since I worked on the existing foundation and made changes based on it.
 
-# Eleventh week, Thursday, September 21
+# Eleventh week, Thursday, September 28th
 
 ## Emanuel Patiño Vera
 - The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing.
 - This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website.
 - I didn't encounter many problems because I worked on the existing foundation. I faced several issues with the implementation of graphical elements in JavaScript since I haven't worked with it much, but I managed to resolve them with examples from the internet and by using CSS for additional styling.
 
-# Twelfth week, Thursday, September 28th
+# Twelfth week, Thursday, October 5th
 
 ## Emanuel Patiño Vera
 - The previous week, I began with an implementation of the clinic profiles, creating some clinics manually in our application.
