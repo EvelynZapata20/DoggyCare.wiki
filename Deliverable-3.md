@@ -22,8 +22,7 @@
 
 # 2. Corporate Image
 ## 2.1. Logo
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/dc68181b-b953-4b7f-822d-70b433b79760)
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/150bfcdb-5e06-4610-963f-50fee5e39d0b)
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/45b1fe2b-4e54-441e-a654-c1f1a2f6c715)
 
 ## 2.2. Slogan
 Healthy Paws, Happy Dogs
@@ -33,4 +32,15 @@ Healthy Paws, Happy Dogs
 
 ## 2.4. Main interfaces
 
+# 3. Target Audience
+DoggyCare is designed to meet the needs of two key audience segments:
+## Dog owners: 
+Our primary target audience consists of all legal-age individuals who have the responsibility of caring for one or more dogs as their pets. To take advantage of the benefits of DoggyCare, dog owners must have access to the internet through a computer. Our application allows them to access vital information regarding the health and well-being of their dogs, as well as receive valuable recommendations from the veterinary clinics they visit.
+## Veterinary clinics and their veterinary staff: 
+DoggyCare also caters to all veterinary clinics which serve dogs and their team of veterinary professionals. These professionals must have access to a computer and the internet. Our application provides them with advanced tools to effectively manage canine patient information, enhancing interaction and efficiency in patient care.
+
+
+Our goal is to offer advanced technological solutions that benefit dog owners concerned about their pets' health and veterinary clinics looking to optimize patient care. With DoggyCare, information and the management of canine patients have never been more accessible and effective.
+
 # 4. Video
+
