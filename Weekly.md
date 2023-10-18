@@ -121,7 +121,9 @@ _Control Meeting:_ Monday 4:00 PM
 
 # Ninth Week: Thursday September 14th
 ## Evelyn Alejandra Zapata Tobón
-
+- Last week, I made the presentation of the second sprint of DoggyCare, during this presentation, I received comments from the teacher, with which I will be able to improve aspects of the project, especially those related to the data analisis. Also I received feedback from the project managers that give me the suggestion of improve the data consistency of the data in the pet register.
+- This week, I will start the planning phase of the third sprint for the project. In this planning phase I will select the requirements for which I will be responsible.
+- An obstacle could be the modification of the data, that might affect the functionally of other modules. 
 
 ## Julián Agudelo Cifuentes
 
@@ -134,27 +136,40 @@ _Control Meeting:_ Monday 4:00 PM
 
 - We presented certain difficulties when properly defining how we would implement the corrections (especially in the vaccine card) but we defined a goal and we will start from there to achieve the objective. Also, we do not feel comfortable with the graphic design of the page, which is why we plan to change it.
 
-# Tenth week, Thursday, September 21th
+# Tenth Week: Thursday September 21st
+## Evelyn Alejandra Zapata Tobón
+- Last week, I selected the requirements I would be responsible for, those related to the authentication functions, that were the requirements FR08, FR09 and FR04, and the part of the owner app that are related to the requirements of the past sprint, like the view of the dogs an the base design.
+- This week, I'll focus on creating the necessary models, forms and views functions in the new app accounts to made the authentication process for vet and owner.
+- A potential obtacle is that i don't know how to make an authentication process for two different users.
+
 ## Emanuel Patiño Vera
 - During the previous week, I made corrections to my sprint's previous functionalities, such as standardizing the types of appointments.
 - This week, I plan to make some changes to the graphical interface of the page, as I don't find the current style of some forms very aesthetically pleasing.
 - I didn't encounter many problems since I worked on the existing foundation and made changes based on it.
 
-# Eleventh week, Thursday, September 28th
+# Eleventh Week: Thursday September 28th
+## Evelyn Alejandra Zapata Tobón
+- Last week, I made the principal configurations of the app accounts including the models, forms, view functions and the file decorators (created to manage the user's permissions).
+- This week, I'll create the principal page and the templates and their respective design for the login, logout and signup functions, including the exceptions in field like birthdate and I'll test them to ensure their function. Also I will make the owner pages related to the requirement of the last sprint in this case the dogs visualization. In the documentation part y will design the logo, create the slogan and the part relates to the orporate identity.
+- A potential obstacle this week is the possible errors that might surge testing the authentication functionalities.
 
 ## Emanuel Patiño Vera
 - The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing. I began with an implementation of the clinic profiles, creating some clinics manually in our application.
 - This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website. And I will work on the functionality for editing clinics and treatment management by veterinarians.
 - I didn't encounter many problems because I worked on the existing foundation. I faced several issues with the implementation of graphical elements in JavaScript since I haven't worked with it much, but I managed to resolve them with examples from the internet and by using CSS for additional styling.
 
-# Twelfth week, Thursday, October 5th
+# Twelfth Week: Thursday October 5th
+## Evelyn Alejandra Zapata Tobón
+- Last week, I 
 
 ## Emanuel Patiño Vera
-- The previous week, The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
+- The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
 - This week, This week, I will make some changes to perfect my functionalities and make corrections to the diagram or relational models of our website.
 - During this week, I encountered several issues while granting the necessary permissions to some veterinarians so that they could edit clinics and add new treatments. I managed to resolve them, although it took a lot of my time, and I had to rely on existing projects and internet forums for guidance.
 
-# Thirteenth week, Thursday, October 19
+# Thirteenth Week: Thursday October 19th
+## Evelyn Alejandra Zapata Tobón
+- Last week, I 
 
 ## Emanuel Patiño Vera
 - During the previous week, I made small changes to improve the functionalities and completed corrections to the relational model, as well as finishing some aspects of the third delivery.
