@@ -121,9 +121,9 @@ _Control Meeting:_ Monday 4:00 PM
 
 # Ninth Week: Thursday September 14th
 ## Evelyn Alejandra Zapata Tobón
-- Last week, I made the presentation of the second sprint of DoggyCare, during this presentation, I received comments from the teacher, with which I will be able to improve aspects of the project, especially those related to the data analisis. Also I received feedback from the project managers that give me the suggestion of improve the data consistency of the data in the pet register.
-- This week, I will start the planning phase of the third sprint for the project. In this planning phase I will select the requirements for which I will be responsible.
-- An obstacle could be the modification of the data, that might affect the functionally of other modules. 
+- Last week, I presented the second sprint of DoggyCare. During this presentation, I received comments from the teacher, which will help me improve various aspects of the project, especially those related to data analysis. I also received feedback from the project managers, who suggested improving the data consistency in the pet registry.
+- This week, I will start the planning phase for the third sprint of the project. In this planning phase, I will identify the requirements for which I will be responsible.
+- One potential obstacle could be the modification of the data, as it may impact the functionality of other modules.
 
 ## Julián Agudelo Cifuentes
 
@@ -138,9 +138,10 @@ _Control Meeting:_ Monday 4:00 PM
 
 # Tenth Week: Thursday September 21st
 ## Evelyn Alejandra Zapata Tobón
-- Last week, I selected the requirements I would be responsible for, those related to the authentication functions, that were the requirements FR08, FR09 and FR04, and the part of the owner app that are related to the requirements of the past sprint, like the view of the dogs an the base design.
-- This week, I'll focus on creating the necessary models, forms and views functions in the new app accounts to made the authentication process for vet and owner.
-- A potential obtacle is that i don't know how to make an authentication process for two different users.
+- Last week, I selected the requirements for which I would be responsible and the documentation part that I will do. These requirements are related to the authentication functions and include FR08, FR09, and FR04. Additionally, I'll be working on the owner app, specifically addressing requirements from the previous sprint that I had only made for vet, such as the dog view and the basic design.
+- This week, I'll be dedicated to creating the essential models, forms, and view functions within the new "accounts" app to start the authentication process for both veterinarians and owners. 
+I will also create the table where I will list the predetermined dog breeds to ensure data consistency.
+- One potential obstacle I may encounter is my lack of knowledge on how to implement an authentication process for two different types of users.
 
 ## Emanuel Patiño Vera
 - During the previous week, I made corrections to my sprint's previous functionalities, such as standardizing the types of appointments.
@@ -149,8 +150,9 @@ _Control Meeting:_ Monday 4:00 PM
 
 # Eleventh Week: Thursday September 28th
 ## Evelyn Alejandra Zapata Tobón
-- Last week, I made the principal configurations of the app accounts including the models, forms, view functions and the file decorators (created to manage the user's permissions).
-- This week, I'll create the principal page and the templates and their respective design for the login, logout and signup functions, including the exceptions in field like birthdate and I'll test them to ensure their function. Also I will make the owner pages related to the requirement of the last sprint in this case the dogs visualization. In the documentation part y will design the logo, create the slogan and the part relates to the orporate identity.
+- Last week, I established the primary configurations for the "accounts" app, which encompassed creating the models, forms, view functions, and file decorators designed to manage user permissions. Also I created the table with the predetermined dog breeds.
+- This week, I'll be working on creating the main page and the corresponding templates with their respective designs for the login, logout, and signup functions. I'll also handle exceptions in fields like birthdate to align with the project's target audience. I'll test these functions to ensure their proper functionality. Additionally, I will develop the owner pages that are related to the requirements from the previous sprint, specifically focusing on the dog visualization.
+In the documentation section, I will design the logo, craft the slogan, and work on the aspects related to corporate identity.
 - A potential obstacle this week is the possible errors that might surge testing the authentication functionalities.
 
 ## Emanuel Patiño Vera
@@ -160,16 +162,19 @@ _Control Meeting:_ Monday 4:00 PM
 
 # Twelfth Week: Thursday October 5th
 ## Evelyn Alejandra Zapata Tobón
-- Last week, I 
+- Last week, I completed the creation of the main page and the templates for the authentication functions, which included handling exceptions. Additionally, I worked on the owner pages, addressing requirements from my previous sprint.
+- This week, my focus will be on rectifying any errors discovered during testing of these functions. I will also finalize my documentation, including the recording of my segment in the video and document the functions for this sprint. I will implement RF04, which involves verifying the status of owners within the system and their association with their respective dogs. Furthermore, I will work on enhancing data consistency, such as changing the "weight" field from a character to an integer with a default unit of kilograms. Lastly, I will incorporate the functionality to select a clinic in the veterinary signup process, acording on what Emanuel implemented.
+- One potential obstacle that could be encountered is the integration of the new "clinic selection" feature into the veterinary signup process.
 
 ## Emanuel Patiño Vera
 - The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
-- This week, This week, I will make some changes to perfect my functionalities and make corrections to the diagram or relational models of our website.
+- This week, I will make some changes to perfect my functionalities and make corrections to the diagram or relational models of our website.
 - During this week, I encountered several issues while granting the necessary permissions to some veterinarians so that they could edit clinics and add new treatments. I managed to resolve them, although it took a lot of my time, and I had to rely on existing projects and internet forums for guidance.
 
 # Thirteenth Week: Thursday October 19th
 ## Evelyn Alejandra Zapata Tobón
-- Last week, I 
+- Over the past week, I addressed errors discovered during the testing of my functions. I completed my documentation, and I successfully implemented RF04, which involved verifying the status of owners within the system and their connection to their respective dogs. Additionally, I worked on enhancing data consistency in all of my requirements, including those from past sprints.
+- This week, I will be delivering the presentation for sprint 3 and seeking feedback from the teacher. Additionally, we'll be conducting a sprint retrospective to evaluate our progress during this sprint and identify areas for improvement.
 
 ## Emanuel Patiño Vera
 - During the previous week, I made small changes to improve the functionalities and completed corrections to the relational model, as well as finishing some aspects of the third delivery.
