@@ -43,4 +43,4 @@ DoggyCare is designed to meet the needs of two key audience segments:
 Our goal is to offer advanced technological solutions that benefit dog owners concerned about their pets' health and veterinary clinics looking to optimize patient care. With DoggyCare, information and the management of canine patients have never been more accessible and effective.
 
 # 4. Video
-
+https://youtu.be/nD6ztJ7846I
