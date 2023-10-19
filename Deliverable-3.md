@@ -5,7 +5,7 @@
 ![DoggyCare DC](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/54014724-e23e-47fe-9a0c-2c03be85db3a)
 ## 1.3. Data Model
 ### 1.3.1. Relational Database Model (RDS)
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/104226278/c4ca2a67-e4ad-4e9d-b997-8923fa074728)
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/104226278/cd88072e-6599-473f-a14a-bf8f5a0ff69f)
 
 ### 1.3.2. Data Dictionary
 <img src="https://github.com/EvelynZapata20/DoggyCare/assets/103339379/f60cf092-e463-4f9e-ac39-ad0218d5e113" width="900" height="auto">
