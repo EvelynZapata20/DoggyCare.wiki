@@ -178,7 +178,7 @@ In the documentation section, I will design the logo, craft the slogan, and work
 
 ## Emanuel Patiño Vera
 - During the previous week, I made small changes to improve the functionalities and completed corrections to the relational model, as well as finishing some aspects of the third delivery.
-- This week, I will give a presentation for sprint 3 and receive feedback from the professor. Additionally, we will conduct a retrospective of this sprint.
+- This week, I will give a presentation for sprint 3 and receive feedback from the professor. Additionally, we will conduct a retrospective of this sprint. I will also start with the development of my functionality in charge, scheduling and cancellation of appointments.
 - I didn't encounter significant issues as I focused more on documentation and making minor adjustments.
 
 
