@@ -30,3 +30,16 @@ By incorporating these recommendations into our sprint processes, we can enhance
 - We need to be more specific for the changes in the functionality required in the web because, in this sprint we had some problems for the changes not all the team are advised and that is a problem for the development. 
 
 We will try to improve our performance this sprint to has better results at the end, we need to work more organized and apply the new thing we learned in the process.
+
+# Sprint 3
+## What Should We Continue to Do (Best Practices)?
+- In this Sprint we used different tolls and libraries for the development of the functionality for this sprint, to have better functionality and less code, that improve the efficiency of the development.
+- We Implement the uses of the branches of GitHub for make changes at the same time, solving the problems we had the previous sprint for the time of code.
+## What Should We Start Doing (Process Improvements)?
+- In this sprint we have different representations of the web service that are not with the same idea because we don’t work together when we did the different diagrams, that caused problems in the understand of the service, that was for no work together, we need to improve the teamwork for this type of activities.
+- In this sprint we don’t use correctly the backlog of the GitHub because we don’t mark the progress we did in the time of the sprint, that don’t help the team to know where we are in the development.
+
+## What Should We Stop Doing (Process Problems and Bottlenecks)?
+- We usually do de weekly during all the weekend but we need to do after the meeting for be more responsible with the times of the reflections of the team.
+- We don’t make the task in the correct time, that can delay the work of the other team members, and that affect the development of the web service.
+
