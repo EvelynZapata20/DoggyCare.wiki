@@ -162,6 +162,9 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - A potential obstacle this week is the possible errors that might surge testing the authentication functionalities.
 
 ## Julian Agudelo Cifuentes
+-The last week I start working with the function of analitycs data for the vet, I investigaste for a library calles CharJS with that I can realice diferents graphics for visualizate the data, also y did the component diagram
+- For the next week I will finish the function of analitycs and edit correctly the new requirement 
+- This week the problem was found the library for develop the graphic because un internet You can find a lot of libraries but not all are compatible with Bootstrap.
 
 ## Emanuel Patiño Vera
 - The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing. I began with an implementation of the clinic profiles, creating some clinics manually in our application.
