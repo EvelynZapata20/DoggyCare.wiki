@@ -126,8 +126,9 @@ _Control Meeting:_ Monday 4:00 PM
 - One potential obstacle could be the modification of the data, as it may impact the functionality of other modules.
 
 ## Julián Agudelo Cifuentes
-
-
+- The las week we presented the progress of the web DoggyCare we were to happy with the result that we made for this delivery but, we had so many things to correct, we recived comments from the teacher Paola we will implementate for the next delivery.
+- This week I will continue with the desing of the vaccination card and the recomendatios page, becuase we deliver all the task but some of them they lack a good desing
+- The big problem I had this weeek was the desing of the page because boostrap generate conflicts with the css file.
 
 ## Emanuel Patiño Vera
 - Last week we presented our second review and received the recommendations and corrections to continue our project. Additionally, we did the sprint retrospective to be able to continue development.
