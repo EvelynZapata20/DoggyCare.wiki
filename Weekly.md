@@ -144,6 +144,11 @@ _Control Meeting:_ Monday 4:00 PM
 I will also create the table where I will list the predetermined dog breeds to ensure data consistency.
 - One potential obstacle I may encounter is my lack of knowledge on how to implement an authentication process for two different types of users.
 
+## Julian Agudelo Cifuentes
+- The last week I work in the desing of the recomendation page, and we distribute the requirements for each one, we did the sprint plannig and organize the new requirement for the analysis of data.
+- This week I will began in the work of the requirements of this sprint and organize the Diagrams.
+- The problem in this week was change the analysis of data of our preoject, for that we need to create a new requirement.
+
 ## Emanuel Patiño Vera
 - During the previous week, I made corrections to my sprint's previous functionalities, such as standardizing the types of appointments.
 - This week, I plan to make some changes to the graphical interface of the page, as I don't find the current style of some forms very aesthetically pleasing.
@@ -156,6 +161,8 @@ I will also create the table where I will list the predetermined dog breeds to e
 In the documentation section, I will design the logo, craft the slogan, and work on the aspects related to corporate identity.
 - A potential obstacle this week is the possible errors that might surge testing the authentication functionalities.
 
+## Julian Agudelo Cifuentes
+
 ## Emanuel Patiño Vera
 - The previous week, I made changes to the graphical interface of the forms for entering new medical records for dogs, as well as how they are displayed. I also added new graphical elements to make the page more appealing. I began with an implementation of the clinic profiles, creating some clinics manually in our application.
 - This week, I will plan how I want to display hospitals and the types of permissions I can provide to veterinarians on the website. And I will work on the functionality for editing clinics and treatment management by veterinarians.
@@ -167,6 +174,8 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - This week, my focus will be on rectifying any errors discovered during testing of these functions. I will also finalize my documentation, including the recording of my segment in the video and document the functions for this sprint. I will implement RF04, which involves verifying the status of owners within the system and their association with their respective dogs. Furthermore, I will work on enhancing data consistency, such as changing the "weight" field from a character to an integer with a default unit of kilograms. Lastly, I will incorporate the functionality to select a clinic in the veterinary signup process, acording on what Emanuel implemented.
 - One potential obstacle that could be encountered is the integration of the new "clinic selection" feature into the veterinary signup process.
 
+## Julian Agudelo Cifuentes
+
 ## Emanuel Patiño Vera
 - The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
 - This week, I will make some changes to perfect my functionalities and make corrections to the diagram or relational models of our website.
@@ -177,6 +186,9 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - Over the past week, I addressed errors discovered during the testing of my functions, completed my documentation, successfully implemented RF04 and ly, I worked on enhancing data consistency in all of my requirements, including those from past sprints. Also I delivered the presentation for sprint 3 and seeked feedback from the teacher. 
 - This week we'll be conducting a sprint retrospective to evaluate our progress during this sprint and identify areas for improvement. Also I will choose the requirements for which I will be responsible in the next sprint and I will begin developing the functionality related to account editing and configuration.
 - A potential roadblock could be developing the programming logic for the password reset feature within the settings panel, because I haven't determined how to implement it while ensuring proper data updates.
+
+## Julian Agudelo Cifuentes
+
 
 ## Emanuel Patiño Vera
 - During the previous week, I made small changes to improve the functionalities and completed corrections to the relational model, as well as finishing some aspects of the third delivery.
