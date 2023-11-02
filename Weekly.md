@@ -178,6 +178,10 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - One potential obstacle that could be encountered is the integration of the new "clinic selection" feature into the veterinary signup process.
 
 ## Julian Agudelo Cifuentes
+- The last Week I work in the data analitycs function, that its a panel for the vet who can see wich is  the most requested type of appointment of his patients, actualy the function is working but I need to improve the visual component of the page
+- For this Week I will imporve the component visual of the page and did the video for the next presentation of the sprint.
+- The problem of the last week was find the way to import all the data I need it for the data analitycs function.
+
 
 ## Emanuel Patiño Vera
 - The previous week, I worked on the functionality for editing clinics and treatment administration by veterinarians, as well as defining DoggyCare's corporate identity (logo and slogan). I also implemented the view for pet owners to be able to see their dogs along with the available clinics and treatments.
@@ -191,7 +195,9 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - A potential roadblock could be developing the programming logic for the password reset feature within the settings panel, because I haven't determined how to implement it while ensuring proper data updates.
 
 ## Julian Agudelo Cifuentes
-
+- The last Week I finish the video, and I improve the visual component of the page of data analitycs, but I will wokr on it later again because I can did it better with more time.
+- This week I will prepare all for the presentation of DoggyCare, I will present the Pitch and I need to make so many test in the page.
+- The problem of the last week was editing the video becuase the time was not enough for all the information we want to share but finally I put only the most important.
 
 ## Emanuel Patiño Vera
 - During the previous week, I made small changes to improve the functionalities and completed corrections to the relational model, as well as finishing some aspects of the third delivery.
