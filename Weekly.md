@@ -204,4 +204,11 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - This week, I will give a presentation for sprint 3 and receive feedback from the professor. Additionally, we will conduct a retrospective of this sprint. I will also start with the development of my functionality in charge, scheduling and cancellation of appointments.
 - I didn't encounter significant issues as I focused more on documentation and making minor adjustments.
 
+# Fourteen Week: Thursday October 26th
+## Emanuel Patiño Vera
+- The last week, I made the presentation for sprint 3 and received feedback from the teacher. Additionally, we made the restrospective. I started the preparation of the appointment dashboard and the scheduling of these by the veterinarians.
+- This week i will continue with the appointment dashboard for the dog owners.
+- I didn't encounter significant issues.
+
+
 
