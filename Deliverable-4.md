@@ -1,0 +1,48 @@
+# 1. Project requirements
+|  Requirement Identifier  | Requirement | Developed (Yes/No)  |
+| ------------------------ | ----------- | --------------------- |
+| FR01 | As soon as the dog owner logs in, the system shall provide the dog owner with the ability to visualize its dog's information (by selecting the tab related to the dog's information, the available tabs for the dog owner to choose from are account, dogs and appointments). | Yes |
+| FR02 | After the user select a dog’s recommendation option, the system shall generate health recommendations by analyzing the dog's medical record, including past illnesses and treatments, offering general guidelines for optimal dog care. | Yes |
+| FR03 | The system shall provide the vet with the ability to access to the medical record of each dog to manage the medical appointments that the dog had attended, the appointments fields will be date, type, symptoms, treatment, and recommendations. | Yes |
+| FR04 | During the dog registration process, the system shall verify the dog owner's registration status through the identification document. | Yes |
+| FR05 | The system shall provide the vet with the ability to register the owner's pets, providing details such as photo, name, owner, birthdate, breed, gender and weight. | Yes |
+| FR06 | The system shall provide the user with the ability to perform searches based on filters that contain the fields of each tab (date, appointment type, dog name, owner name, recommendations). | Yes |
+| FR07 | The system shall provide the dog owner with the ability to see the information about all the registered clinics with a dashboard that includes their photo, address, ID, opening hours and rating. | Yes |
+| FR08 |  If the user doesn’t have an account, then the system should provide the user with the ability to register, including relevant personal data (Name, birthdate, identification, telephone, address, e-mail, password).  | Yes |
+| FR09 | If the user already has an account, then the system should provide the user with the ability to log in using his e-mail and password. | Yes |
+| FR10 | The system shall provide the vet with the ability to manage the dog’s vaccination card trough an option within the medical record, that will allow them to see the basic vaccination shots and mark which one has already been applied. | Yes |
+| FR11 | The system should provide the vet with the ability to schedule user appointments if and only if the appointment date is greater than the current date. | Yes |
+| FR12 | After generating health recommendations about a dog's well-being, the system should display them in descending order of importance, starting with those that can have a great impact on the dog's health, and moving towards those of relatively minor importance. | Yes |
+| FR13 | The system should provide the dog owner with the ability to see the information about the services offered by the veterinary clinics, like the available treatments. | Yes |
+| FR14 | The system shall provide the vet with the ability to edit dog’s information through an administration panel.  | Yes |
+| FR15 | The system should provide the user with the ability to edit their personal info through an administration panel. | Yes |
+| FR16 | If the dog owner can’t attend an appointment in the veterinary, the system should provide the dog owner with the ability to cancel a date that was programmed by the vet or themselves if and only if the current date is before the appointment’s date. | Yes |
+| FR17 | After accessing a vet service, the system could provide the dog owner with the ability to submit reviews, and ratings for the services they have used trough a form.  | Yes |
+| FR18 | The system could include a data export feature for vets that allows them to download information within the medical record including the vaccination card. | Yes |
+| FR19 | If there are missing treatments, appointments or vaccines in the medical record of a dog, then the system could send notifications to the dog owner to remember them to complete those items. | Yes |
+| FR20 | The system could provide the vet with the ability to post important information about their clinic in a news panel. | Yes |
+
+# 2. Poster
+
+# 3. System design
+## 3.1. Data Model
+## 3.2. Implementation View
+## 3.3. Deployment View
+
+# 4. Usability analysis
+|  Comment / Observation  | Possible Improvement Action | Improvement Implementation (Yes/No)  |
+| ------------------------ | ----------- | --------------------- |
+|  |  |  |
+
+# 5. Repository
+https://github.com/EvelynZapata20/DoggyCare.git
+
+# 6. Video
+
+# 7. Project Management
+## 7.1. Backlog
+[Backlog](https://github.com/users/EvelynZapata20/projects/1/views/1)
+## 7.2. Weekly Meetings
+[Weekly](https://github.com/EvelynZapata20/DoggyCare/wiki/Weekly)
+## 7.3. Retrospective
+[Sprint Retrospectives - Sprint 4](https://github.com/EvelynZapata20/DoggyCare/wiki/Sprint-Retrospectives#sprint-4)
