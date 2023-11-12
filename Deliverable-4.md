@@ -30,11 +30,13 @@
 ## 3.1. Data Model
 ## 3.2. Implementation View
 ## 3.3. Deployment View
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a119f2d4-009d-4c07-9a82-0d99d47d4f04)
 
 # 4. Usability analysis
 |  Comment / Observation  | Possible Improvement Action | Improvement Implementation (Yes/No)  |
 | ------------------------ | ----------- | --------------------- |
-|  |  |  |
+| "It's a bit disappointing that the webpage only functions properly on a computer and doesn't have good functionality on a cellphone" | Implement a responsive design to adapt to different devices, especially mobile phones and tablets.  | No |
+| "There should be more security when a veterinarian registers as a member of a clinic" | Implement a clinic authentication system where verification is required during registration, distinguishing between regular veterinarians and administrators | No |
 
 # 5. Repository
 https://github.com/EvelynZapata20/DoggyCare.git
