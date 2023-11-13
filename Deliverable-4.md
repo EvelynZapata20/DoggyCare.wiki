@@ -22,7 +22,7 @@
 | FR19 | If there are missing treatments, appointments or vaccines in the medical record of a dog, then the system could send notifications to the dog owner to remember them to complete those items. | Yes |
 | FR20 | The system could provide the vet with the ability to post important information about their clinic in a news panel. | Yes |
 | FR21 | The system should provide admin vets with the ability to see and manage the information about their veterinary clinic and the available treatments. | Yes |
-| FR22 | Pendiente de redacción (Julián) | Yes |
+| FR22 | The system should provide vets with the ability to see the data collection about the type of appointments the pet owners most request to the veterinary, for the vet can analyze this information.	 | Yes |
 
 # 2. Poster
 
