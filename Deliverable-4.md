@@ -37,6 +37,8 @@
 | ------------------------ | ----------- | --------------------- |
 | "It's a bit disappointing that the webpage only functions properly on a computer and doesn't have good functionality on a cellphone" | Implement a responsive design to adapt to different devices, especially mobile phones and tablets.  | No |
 | "There should be more security when a veterinarian registers as a member of a clinic" | Implement a clinic authentication system where verification is required during registration, distinguishing between regular veterinarians and administrators | No |
+| "Although the page has general acceptance in terms of its functionalities, I would like it to be possible to have more direct contact with the veterinarian my pet goes to." | Implement a chat system so veterinarians can talk in real time with pet owners.  | No |
+| "I really like the application and I think it would be even better if a way to make recommendations through artificial intelligence could be implemented to have more complete analysis." | Implement a model which is trained with information that makes recommendations based on the pet's medical history.  | No |
 
 # 5. Repository
 https://github.com/EvelynZapata20/DoggyCare.git
