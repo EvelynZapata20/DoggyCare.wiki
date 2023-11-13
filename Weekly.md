@@ -190,7 +190,7 @@ In the documentation section, I will design the logo, craft the slogan, and work
 
 # Thirteenth Week: Thursday October 19th
 ## Evelyn Alejandra Zapata Tobón
-- Over the past week, I addressed errors discovered during the testing of my functions, completed my documentation, successfully implemented RF04 and ly, I worked on enhancing data consistency in all of my requirements, including those from past sprints. Also I delivered the presentation for sprint 3 and seeked feedback from the teacher. 
+- Over the past week, I addressed errors discovered during the testing of my functions, completed my documentation and successfully implemented RF04. I worked on enhancing data consistency in all of my requirements, including those from past sprints. Also I delivered the presentation for sprint 3 and seeked feedback from the teacher. 
 - This week we'll be conducting a sprint retrospective to evaluate our progress during this sprint and identify areas for improvement. Also I will choose the requirements for which I will be responsible in the next sprint and I will begin developing the functionality related to account editing and configuration.
 - A potential roadblock could be developing the programming logic for the password reset feature within the settings panel, because I haven't determined how to implement it while ensuring proper data updates.
 
@@ -205,18 +205,33 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - I didn't encounter significant issues as I focused more on documentation and making minor adjustments.
 
 # Fourteen Week: Thursday October 26th
+## Evelyn Alejandra Zapata Tobón
+- Last week, I conducted the sprint retrospective for the third sprint. Also I selected the specific requirements that I will be responsible for in the upcoming sprint and I successfully implemented the functionality to manage user accounts and enable password changes.
+- This week my focus will be on testing the functionality related to account management and designing it's. Also I will be initiating the development of the logical components for the ranking system.
+- A potential obstacle might be the potential interference between associations in the rating section.
+
 ## Emanuel Patiño Vera
 - The last week, I made the presentation for sprint 3 and received feedback from the teacher. Additionally, we made the restrospective. I started the preparation of the appointment dashboard and the scheduling of these by the veterinarians.
 - This week i will continue with the appointment dashboard for the dog owners.
 - I didn't encounter significant issues.
 
-# Fifteenth Week: Thursday November 2th
+# Fifteenth Week: Thursday November 2nd
+## Evelyn Alejandra Zapata Tobón
+- In the previous week, I developed the logical part for the ranking system applied to each entry in the medical records of dogs.
+- This week, I will complete this requirement by implementing the logic necessary to calculate the veterinarian's rating based on the associated medical records and the clinic's rating derived from its associated veterinarians. Additionally, I will enhance the user experience by incorporating star-rated fields into the rating interface. Finally I will do my documentation part, which includes the infographic, my part of the video (owner's functionalities), the interview of two people for my usability analysis, and refining the deployment diagram.
+- A potential obstacle might be ensuring accuracy and consistency throughout the remaining components of the rating logic.
+
 ## Emanuel Patiño Vera
 - The last week, I finished appointments functionality with the CRUD operations for the vets.
 - This week I will carry out the final part of my functionalities, which will be the news window with the CRUD operations and implement the necessary views so that the owners can access the information.
 - I didn't encounter significant issues.
 
 # Sixteenth Week: Thursday November 9th
+## Evelyn Alejandra Zapata Tobón
+- Last week, I successfully completed FR17 by implementing all rating functions and designs, and addressed bugs in the initial logic. Additionally, I fulfilled my documentation responsibilities.
+- This week, my focus is on refining all aspects of my code, conducting final tests within the application, and deploying the project on Google Cloud. To finally present the last sprint of the project.
+- A potential obstacle might be deployment issues.
+
 ## Emanuel Patiño Vera
 - The last week, I finished with the news functionality and its CRUD operations, in addition to including the appointment and news windows in the pet owners menu. With this I finished my assigned functionalities
 - During this week I will complete the last documentation details and I will present the last presentation of the project, to give the final retrospective.
