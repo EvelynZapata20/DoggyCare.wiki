@@ -210,5 +210,17 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - This week i will continue with the appointment dashboard for the dog owners.
 - I didn't encounter significant issues.
 
+# Fifteenth Week: Thursday November 2th
+## Emanuel Patiño Vera
+- The last week, I finished appointments functionality with the CRUD operations for the vets.
+- This week I will carry out the final part of my functionalities, which will be the news window with the CRUD operations and implement the necessary views so that the owners can access the information.
+- I didn't encounter significant issues.
+
+# Sixteenth Week: Thursday November 9th
+## Emanuel Patiño Vera
+- The last week, I finished with the news functionality and its CRUD operations, in addition to including the appointment and news windows in the pet owners menu. With this I finished my assigned functionalities
+- During this week I will complete the last documentation details and I will present the last presentation of the project, to give the final retrospective.
+- I had some problems with the pet information filtering aspects, but I was able to solve them with the documentation.
+
 
 
