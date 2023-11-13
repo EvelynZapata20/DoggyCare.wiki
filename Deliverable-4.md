@@ -25,6 +25,7 @@
 | FR22 | The system should provide vets with the ability to see the data collection about the type of appointments the pet owners most request to the veterinary, for the vet can analyze this information.	 | Yes |
 
 # 2. Poster
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/69fff843-8003-4c45-b3f3-6131179a81b9)
 
 # 3. System design
 ## 3.1. Data Model
