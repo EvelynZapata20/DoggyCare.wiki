@@ -64,7 +64,7 @@
 https://github.com/EvelynZapata20/DoggyCare.git
 
 # 6. Video
-https://www.youtube.com/watch?v=-rmb-pttm6U
+
 
 # 7. Project Management
 ## 7.1. Backlog
