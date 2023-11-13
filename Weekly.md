@@ -192,7 +192,7 @@ In the documentation section, I will design the logo, craft the slogan, and work
 ## Evelyn Alejandra Zapata Tobón
 - Over the past week, I addressed errors discovered during the testing of my functions, completed my documentation and successfully implemented RF04. I worked on enhancing data consistency in all of my requirements, including those from past sprints. Also I delivered the presentation for sprint 3 and seeked feedback from the teacher. 
 - This week we'll be conducting a sprint retrospective to evaluate our progress during this sprint and identify areas for improvement. Also I will choose the requirements for which I will be responsible in the next sprint and I will begin developing the functionality related to account editing and configuration.
-- A potential roadblock could be developing the programming logic for the password reset feature within the settings panel, because I haven't determined how to implement it while ensuring proper data updates.
+- A potential obstacle could be developing the programming logic for the password reset feature within the settings panel, because I haven't determined how to implement it while ensuring proper data updates.
 
 ## Julian Agudelo Cifuentes
 - The last Week I finish the video, and I improve the visual component of the page of data analitycs, but I will wokr on it later again because I can did it better with more time.
