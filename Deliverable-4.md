@@ -22,12 +22,30 @@
 | FR19 | If there are missing treatments, appointments or vaccines in the medical record of a dog, then the system could send notifications to the dog owner to remember them to complete those items. | Yes |
 | FR20 | The system could provide the vet with the ability to post important information about their clinic in a news panel. | Yes |
 | FR21 | The system should provide admin vets with the ability to see and manage the information about their veterinary clinic and the available treatments. | Yes |
-| FR22 | The system should provide vets with the ability to see and the analysis of data about their type of date the pet owner request. | Yes |
+| FR22 | Pendiente de redacción (Julián) | Yes |
 
 # 2. Poster
 
 # 3. System design
 ## 3.1. Data Model
+### 3.1.1. Relational Database Model (RDS)
+![Imagen de WhatsApp 2023-11-12 a las 18 14 05_ca314d12](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/7243169d-51af-417c-a251-b0dc595ef905)
+
+### 3.1.2. Data Dictionary
+![Imagen de WhatsApp 2023-11-12 a las 18 14 03_f83d27f1](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a33e2e48-a8e1-48fa-8852-ba0b5dc76715)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 03_18974e6b](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/f602a0a8-0dda-4ad2-80b5-6d0b358b3840)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 03_903f3e97](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/730f3b07-17f9-43d4-93c3-c66cae4e8ec7)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_fb3494f4](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/8a5dbb5e-f549-4c5e-bd78-df9d689840ea)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_06ce3fc1](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/cb0294ce-7a59-4dae-b853-ef8ec5a93ac2)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_bdf23b19](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/6223bce1-3871-457c-bd6d-5fdacf1f1828)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_0d6a0403](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/d36ea975-3bfd-40d1-a407-ab19c3f56117)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_d4f90c76](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/640afebe-8790-4f46-9214-da8362a9a060)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_e0a70993](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/c0fa639b-214e-484c-9ab0-733c0d68f018)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 05_eb1639a2](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/2469f025-cbfb-4098-a597-5c2534c08753)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 05_33ea5837](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/3048fc33-c7f8-4414-b8aa-7ecc89508fc3)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 05_a08ebc38](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/b8f74a9a-5a70-4724-886b-8b51c1b3ad85)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 05_934b015c](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/af162302-5171-454d-9007-9a08b1da6f86)
+
 ## 3.2. Implementation View
 ## 3.3. Deployment View
 ![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a119f2d4-009d-4c07-9a82-0d99d47d4f04)
