@@ -28,7 +28,6 @@
 
 # 3. System design
 ## 3.1. Data Model
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/1382b744-5b1b-4da7-a367-2c90c2f1907b)
 ### 3.1.1. Relational Database Model (RDS)
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 05_ca314d12](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/7243169d-51af-417c-a251-b0dc595ef905)
 
@@ -48,6 +47,7 @@
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 05_934b015c](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/af162302-5171-454d-9007-9a08b1da6f86)
 
 ## 3.2. Implementation View
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/1382b744-5b1b-4da7-a367-2c90c2f1907b)
 ## 3.3. Deployment View
 ![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a119f2d4-009d-4c07-9a82-0d99d47d4f04)
 
