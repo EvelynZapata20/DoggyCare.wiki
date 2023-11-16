@@ -210,6 +210,11 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - This week my focus will be on testing the functionality related to account management and designing it's. Also I will be initiating the development of the logical components for the ranking system.
 - A potential obstacle might be the potential interference between associations in the rating section.
 
+## Julian Agudelo
+- The last week I work in the presentation of the last week and the pitch of the 3 delivery.
+- This week I will work in the functionallity of notifications for the pet owner and apply the recomendations the teacher said us in the last delivery.
+- The last week I dont have a problem, the most complicated was write a good pitch, but i dont had a problem doing that.
+
 ## Emanuel Patiño Vera
 - The last week, I made the presentation for sprint 3 and received feedback from the teacher. Additionally, we made the restrospective. I started the preparation of the appointment dashboard and the scheduling of these by the veterinarians.
 - This week i will continue with the appointment dashboard for the dog owners.
@@ -221,6 +226,12 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - This week, I will complete this requirement by implementing the logic necessary to calculate the veterinarian's rating based on the associated medical records and the clinic's rating derived from its associated veterinarians. Additionally, I will enhance the user experience by incorporating star-rated fields into the rating interface. Finally I will do my documentation part, which includes the infographic, my part of the video (owner's functionalities), the interview of two people for my usability analysis, and refining the deployment diagram.
 - A potential obstacle might be ensuring accuracy and consistency throughout the remaining components of the rating logic.
 
+## Julian Agudelo Cifuentes
+- The last week I work in the notification requirement for the pet owner, I develop this requirement and I improe the desing of the page stadistics of the vet.
+- This Week I will work in the vaccination card and the video for the last delivery.
+- The last week I had problems with the JS because so many things dont work, until I dont know why those function dosent work, that forced my self to change the idea I had with the notifications.
+
+
 ## Emanuel Patiño Vera
 - The last week, I finished appointments functionality with the CRUD operations for the vets.
 - This week I will carry out the final part of my functionalities, which will be the news window with the CRUD operations and implement the necessary views so that the owners can access the information.
@@ -231,6 +242,11 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - Last week, I successfully completed FR17 by implementing all rating functions and designs, and addressed bugs in the initial logic. Additionally, I fulfilled my documentation responsibilities.
 - This week, my focus is on refining all aspects of my code, conducting final tests within the application, and deploying the project on Google Cloud. To finally present the last sprint of the project.
 - A potential obstacle might be deployment issues.
+
+## Julian Agudelo Cifuentes
+- The last Week I work in the vaccination card, with that I had a lot of problems, but I finish the video for this delivery.
+- This week I hope finish the vaccination card, because always appear a new error, but I have all the week for work in this functionality, and I will prepare a new pitch
+- The problem I had the last week was relacionated with the vaccination card, yes all my problems are with that but I hope finish this requirement this week.
 
 ## Emanuel Patiño Vera
 - The last week, I finished with the news functionality and its CRUD operations, in addition to including the appointment and news windows in the pet owners menu. With this I finished my assigned functionalities
