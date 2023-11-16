@@ -210,7 +210,7 @@ In the documentation section, I will design the logo, craft the slogan, and work
 - This week my focus will be on testing the functionality related to account management and designing it's. Also I will be initiating the development of the logical components for the ranking system.
 - A potential obstacle might be the potential interference between associations in the rating section.
 
-## Julian Agudelo
+## Julian Agudelo Cifuentes
 - The last week I work in the presentation of the last week and the pitch of the 3 delivery.
 - This week I will work in the functionallity of notifications for the pet owner and apply the recomendations the teacher said us in the last delivery.
 - The last week I dont have a problem, the most complicated was write a good pitch, but i dont had a problem doing that.
