@@ -18,7 +18,7 @@
 | FR15 | The system should provide the user with the ability to edit their personal info through an administration panel. | Yes |
 | FR16 | If the dog owner can’t attend an appointment in the veterinary, the system should provide the vet with the ability to cancel a date that was programmed if and only if the current date is before the appointment’s date. | Yes |
 | FR17 | After accessing a vet service, the system could provide the dog owner with the ability to submit ratings for the services they have used trough a form.  | Yes |
-| FR18 | The system could include a data export feature for vets that allows them to download information within the medical record including the vaccination card. | Yes |
+| FR18 | The system could include a data export feature for vets that allows them to download information within the medical record including the vaccination card. | No |
 | FR19 | If there are missing treatments, appointments or vaccines in the medical record of a dog, then the system could send notifications to the dog owner to remember them to complete those items. | Yes |
 | FR20 | The system could provide the vet with the ability to post important information about their clinic in a news panel. | Yes |
 | FR21 | The system should provide admin vets with the ability to see and manage the information about their veterinary clinic and the available treatments. | Yes |
