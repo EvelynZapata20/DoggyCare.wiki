@@ -47,7 +47,7 @@ We will try to improve our performance this sprint to has better results at the 
 ## What Should We Continue to Do (Best Practices)?
 - We should continue the practice of continuously improving the design of the web, for a better user experience.
 - We should continue documenting and reporting the modifications made during each week, to help the team with time and develop management.
-- We should continue improving and testing our web's functionality to for identify and address any potential issues, enhancing performance, and meeting the expectations of our users.
+- We should continue improving and testing our web's functionality to identify and address any potential issues, enhancing performance, and meeting the expectations of our users.
 
 ## What Should We Start Doing (Process Improvements)?
 - We should begin incorporating the recommendations provided by potential users in the usability analysis, as well as those from our teacher, Paola, as they offer valuable and useful insights.
