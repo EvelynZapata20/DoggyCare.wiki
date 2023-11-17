@@ -30,14 +30,13 @@
 # 3. System design
 ## 3.1. Data Model
 ### 3.1.1. Relational Database Model (RDS)
-![Imagen de WhatsApp 2023-11-12 a las 18 14 05_ca314d12](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/7243169d-51af-417c-a251-b0dc595ef905)
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/96e8c05d-42b1-4add-ac96-bc6b9f6f938d)
 
 ### 3.1.2. Data Dictionary
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 03_f83d27f1](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a33e2e48-a8e1-48fa-8852-ba0b5dc76715)     
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 03_18974e6b](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/f602a0a8-0dda-4ad2-80b5-6d0b358b3840)     
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 03_903f3e97](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/730f3b07-17f9-43d4-93c3-c66cae4e8ec7)     
-![Imagen de WhatsApp 2023-11-12 a las 18 14 04_fb3494f4](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/8a5dbb5e-f549-4c5e-bd78-df9d689840ea)     
-![Imagen de WhatsApp 2023-11-12 a las 18 14 04_06ce3fc1](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/cb0294ce-7a59-4dae-b853-ef8ec5a93ac2)     
+![Imagen de WhatsApp 2023-11-12 a las 18 14 04_fb3494f4](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/8a5dbb5e-f549-4c5e-bd78-df9d689840ea)        
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 04_bdf23b19](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/6223bce1-3871-457c-bd6d-5fdacf1f1828)     
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 04_0d6a0403](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/d36ea975-3bfd-40d1-a407-ab19c3f56117)     
 ![Imagen de WhatsApp 2023-11-12 a las 18 14 04_d4f90c76](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/640afebe-8790-4f46-9214-da8362a9a060)     
