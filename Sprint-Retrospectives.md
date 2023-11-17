@@ -44,3 +44,16 @@ We will try to improve our performance this sprint to has better results at the 
 - We don’t make the task in the correct time, that can delay the work of the other team members, and that affect the development of the web service.
 
 # Sprint 4
+## What Should We Continue to Do (Best Practices)?
+- We should continue the practice of continuously improving the design of the web, for a better user experience.
+- We should continue documenting and reporting the modifications made during each week, to help the team with time and develop management.
+- We should continue improving and testing our web's functionality to for identify and address any potential issues, enhancing performance, and meeting the expectations of our users.
+
+## What Should We Start Doing (Process Improvements)?
+- We should begin incorporating the recommendations provided by potential users in the usability analysis, as well as those from our teacher, Paola, as they offer valuable and useful insights.
+- We should start improving the logical structure of the web application to incorporate best practices, facilitating scalability and maintenance. This involves ensuring that each application has more specific functionalities.
+
+## What Should We Stop Doing (Process Problems and Bottlenecks)?
+- We must stop making last-minute changes to prevent the potential creation of issues.
+
+This marks the conclusion of our last sprint, and despite encountering some challenges, we are pleased with the results, confident that we have developed a good product. We believe that with further refinement, we can transform it into a very valuable tool.
