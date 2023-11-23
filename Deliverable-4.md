@@ -49,7 +49,7 @@
 ## 3.2. Implementation View
 ![image](https://github.com/EvelynZapata20/DoggyCare/assets/54869521/1382b744-5b1b-4da7-a367-2c90c2f1907b)
 ## 3.3. Deployment View
-![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a114b34b-a402-40c8-bd31-0a5002c44be0)
+![image](https://github.com/EvelynZapata20/DoggyCare/assets/103339379/a119f2d4-009d-4c07-9a82-0d99d47d4f04)
 
 # 4. Usability analysis
 |  Comment / Observation  | Possible Improvement Action | Improvement Implementation (Yes/No)  |
